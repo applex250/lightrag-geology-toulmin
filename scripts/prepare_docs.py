@@ -2,13 +2,13 @@
 """prepare_docs.py —— 把 MinerU 解析结果整理成 LightRAG 可直接摄入的 Markdown 文献库。
 
 输入
-    E:\\RAGK\\build\\mineru\\<doc_id>\\full.md   MinerU(云端 vlm) 逐篇解析结果
-    E:\\RAGK\\build\\mineru\\manifest.json       doc_id -> 原始 PDF 文件名
+    build/mineru/<doc_id>\\full.md   MinerU(云端 vlm) 逐篇解析结果
+    build/mineru/manifest.json       doc_id -> 原始 PDF 文件名
 
 输出
-    E:\\RAGK\\ragkb\\docs\\<doc_id>.md           清洗后的正文（H1=标题，H2+=章节）
-    E:\\RAGK\\ragkb\\manifest.json              每篇文献的元数据 + 规模统计
-    E:\\RAGK\\ragkb\\report_prepare.txt          预处理报告
+    docs\\<doc_id>.md           清洗后的正文（H1=标题，H2+=章节）
+    manifest.json              每篇文献的元数据 + 规模统计
+    report_prepare.txt          预处理报告
 
 清洗规则
     1. 删除图片占位行 ![](images/xxx.jpg)，保留图注文字（FIGURE n | ...）

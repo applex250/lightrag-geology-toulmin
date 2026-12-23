@@ -1,6 +1,6 @@
 {
  "when": "2026-11-30 15:45:49",
- "kb_dir": "E:\\RAGK\\ragkb\\kb_storage",
+ "kb_dir": "kb_storage",
  "entities": 15961,
  "relations": 24765,
  "types": {

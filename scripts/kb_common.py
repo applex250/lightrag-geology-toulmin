@@ -569,4 +569,11 @@ def markdown_chunker(max_tokens: int = 1200, target: int = 950):
 
 
 def load_manifest(path: str) -> dict:
-    return json.load(open(path, encoding="utf-8"))
+    """载入 manifest；md 若为相对路径则解析到 manifest 所在目录。"""
+    m = json.load(open(path, encoding="utf-8"))
+    base = os.path.dirname(os.path.abspath(path))
+    for d in m.get("docs", []):
+        md = d.get("md")
+        if md and not os.path.isabs(md):
+            d["md"] = os.path.join(base, md)
+    return m

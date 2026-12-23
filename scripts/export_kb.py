@@ -5,7 +5,7 @@
     python scripts/export_kb.py --top 100       # 只导出度数最高的 100 个实体
     python scripts/export_kb.py --format md     # 额外生成 Markdown 摘要
 
-输出（默认 E:\\RAGK\\ragkb\\exports\\）
+输出（默认 exports/）
     entities.csv     name, type, degree, description, source_file_path
     relations.csv    source, target, keywords, weight, description
     summary.md       规模、类型分布、Top 实体、Top 关系
