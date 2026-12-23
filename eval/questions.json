@@ -1,0 +1,108 @@
+[
+ {
+  "id": "Q01",
+  "q": "Kosi megafan 的决口改道历史与地貌演化",
+  "expect": [
+   "60e76cede630d8e6"
+  ],
+  "note": "Kosi megafan"
+ },
+ {
+  "id": "Q02",
+  "q": "Miocene Lake Pannon 扇三角洲的进积与退积过程",
+  "expect": [
+   "fe6dfdbb1c95299b"
+  ],
+  "note": "Lake Pannon"
+ },
+ {
+  "id": "Q03",
+  "q": "海滩面超临界回流形成的 backset lamination",
+  "expect": [
+   "8993883851c418ad"
+  ],
+  "note": "Backset lamination"
+ },
+ {
+  "id": "Q04",
+  "q": "Chicxulub 撞击喷出物与海啸回流沉积中的恐龙化石",
+  "expect": [
+   "099a62c7ab3a83b1"
+  ],
+  "note": "Tsunami backwash"
+ },
+ {
+  "id": "Q05",
+  "q": "Marnoso-arenacea 组 Contessa 关键层的局限-反射巨浊积岩",
+  "expect": [
+   "001c21cfb2c1454a"
+  ],
+  "note": "Contained-Reflected"
+ },
+ {
+  "id": "Q06",
+  "q": "Green River 组始新世气候与湖相旋回",
+  "expect": [
+   "1ba490e116b8e001"
+  ],
+  "note": "Climate impact on fluvial-lake"
+ },
+ {
+  "id": "Q07",
+  "q": "Cambrian wave-dominated tidal-flat deposits in central Wisconsin",
+  "expect": [
+   "e87fbc8542990042"
+  ],
+  "note": "tidal-flat"
+ },
+ {
+  "id": "Q08",
+  "q": "Ganges 河流量变率与沉积构造的定量关系",
+  "expect": [
+   "8d95f1c91fc9b58a"
+  ],
+  "note": "Ganges"
+ },
+ {
+  "id": "Q09",
+  "q": "短暂性河流末端朵体的相分布与沉积构型",
+  "expect": [
+   "4a6b1dc2e541757d"
+  ],
+  "note": "terminal lobes"
+ },
+ {
+  "id": "Q10",
+  "q": "Willwood 组岁差尺度旋回的沉积记录",
+  "expect": [
+   "b8bf18a57cbb7944"
+  ],
+  "note": "Precession"
+ },
+ {
+  "id": "Q11",
+  "q": "Neslen 组潮汐影响河流沉积的沉积控制因素",
+  "expect": [
+   "966b8a0990ac547d",
+   "ad51601db2201fc2",
+   "1ee6e3549acdce4e"
+  ],
+  "note": "Neslen"
+ },
+ {
+  "id": "Q12",
+  "q": "陆坡水道体系的下切、绕行与沉积物充填时序",
+  "expect": [
+   "5f14822fcef0c7dc"
+  ],
+  "note": "slope-channel"
+ },
+ {
+  "id": "Q13",
+  "q": "Kudat 组 Tajau 砂岩的深水成因",
+  "expect": [
+   "cfaff99925271a43"
+  ],
+  "note": "Tajau"
+ }
+]

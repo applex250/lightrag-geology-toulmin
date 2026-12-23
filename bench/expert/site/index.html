@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>地学文献问答评测 · 专家评分</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --panel:#fff; --line:#e2e5ea; --txt:#1f2328; --dim:#6b7280;
+    --accent:#2563eb; --good:#15803d; --bad:#b91c1c; --warn:#b45309; --sel:#dbeafe;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font:14px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+  header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);
+         padding:10px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header h1{font-size:15px;margin:0;font-weight:600}
+  .prog{font-size:12px;color:var(--dim)}
+  .spacer{flex:1}
+  input[type=text]{border:1px solid var(--line);border-radius:6px;padding:5px 9px;font-size:13px}
+  button{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 12px;
+         cursor:pointer;font-size:13px;color:var(--txt)}
+  button:hover{border-color:var(--accent);color:var(--accent)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  button.primary:hover{opacity:.9;color:#fff}
+  .tabs{display:flex;gap:8px;padding:12px 20px 0}
+  .tab{padding:8px 16px;border:1px solid var(--line);border-bottom:none;border-radius:8px 8px 0 0;
+       background:#eef0f3;color:var(--dim);cursor:pointer;font-size:13px}
+  .tab.on{background:#fff;color:var(--txt);font-weight:600}
+  main{padding:0 20px 60px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:0 10px 10px 10px;padding:18px 20px}
+  .note{background:#fbfbfc;border:1px solid var(--line);border-radius:8px;padding:10px 14px;
+        font-size:13px;color:#4b5563;margin-bottom:16px}
+  table{width:100%;border-collapse:collapse}
+  th,td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top;text-align:left}
+  th{font-size:12px;color:var(--dim);font-weight:600;position:sticky;top:56px;background:#fff}
+  td.q{width:52%;font-size:13.5px}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+  .seg button{border:0;border-radius:0;padding:4px 10px;font-size:12.5px;background:#fff}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button.on{background:var(--accent);color:#fff}
+  .seg.ok button.on{background:var(--good)}
+  .seg.bad button.on{background:var(--bad)}
+  .muted{color:var(--dim);font-size:12px}
+  .qcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:18px}
+  .qcard h3{font-size:14.5px;margin:0 0 10px;line-height:1.6}
+  .kp{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px dashed #eceff3}
+  .kp .txt{flex:1;font-size:13.5px}
+  textarea{width:100%;border:1px solid var(--line);border-radius:7px;padding:8px 10px;
+           font:13px/1.6 inherit;resize:vertical;min-height:52px}
+  .nav{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .ansgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:1200px){.ansgrid{grid-template-columns:1fr}}
+  .ans{border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column}
+  .ans .hd{padding:8px 12px;border-bottom:1px solid var(--line);font-weight:600;font-size:13px;
+           background:#fafbfc;border-radius:10px 10px 0 0}
+  .ans .bd{padding:10px 12px;font-size:13px;flex:1;color:#374151;max-height:520px;overflow-y:auto}
+  .ans .bd.raw{white-space:pre-wrap}
+  .ans .bd p{margin:.45em 0}
+  .ans .bd h5{margin:.75em 0 .3em;font-size:13px;color:#111827}
+  .ans .bd ul,.ans .bd ol{margin:.3em 0 .4em 1.25em;padding:0}
+  .ans .bd li{margin:.12em 0}
+  .ans .bd code{background:#f3f4f6;border-radius:4px;padding:1px 4px;font-size:12px}
+  .ans .bd blockquote{border-left:3px solid #e5e7eb;margin:.4em 0;padding-left:.6em;color:#4b5563}
+  .ans .bd hr{border:0;border-top:1px solid #eceff3;margin:.7em 0}
+  .ans .ft{padding:10px 12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px}
+  .row{display:flex;align-items:center;gap:8px}
+  .row .lab{width:44px;font-size:12px;color:var(--dim)}
+  .chk{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--bad);cursor:pointer}
+  .toast{position:fixed;right:20px;bottom:20px;background:#111827;color:#fff;padding:10px 14px;
+         border-radius:8px;font-size:13px;opacity:0;transition:.25s;pointer-events:none}
+  .toast.show{opacity:1}
+  .hint{font-size:12.5px;color:var(--dim);margin:6px 0 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>地学文献问答评测 · 专家评分</h1>
+  <label class="muted">专家编号</label>
+  <input type="text" id="expert" placeholder="如 E1 或您的姓氏拼音" style="width:150px">
+  <span class="prog" id="prog"></span>
+  <div class="spacer"></div>
+  <button id="expAll" class="primary">导出全部 CSV</button>
+  <button id="reset">清空</button>
+</header>
+
+<div class="tabs">
+  <div class="tab on" data-tab="1">任务 1 · 题目代表性（40 题）</div>
+  <div class="tab" data-tab="2">任务 2 · 要点校验（10 题）</div>
+  <div class="tab" data-tab="3">任务 3 · 答案盲评（60 份）</div>
+</div>
+
+<main>
+  <div class="panel" id="panel"></div>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script>
+if (typeof EXP_DATA === "undefined") {
+  document.body.innerHTML = '<div style="padding:40px;font:16px sans-serif;color:#b91c1c">' +
+    'data.js 未加载：请确认 index.html 与 data.js 在同一目录，用 Chrome/Edge 打开。</div>';
+  throw new Error("no data");
+}
+const KEY = "expert-eval-v1:", CUR = "expert-eval-current";
+function loadState(id) {
+  return JSON.parse(localStorage.getItem(KEY + id) ||
+    '{"expert":"","t1":{},"t2":{},"t3":{}}');
+}
+let state = loadState(localStorage.getItem(CUR) || "");
+let tab = "1", cur3 = 0, mdOn = true;
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* 轻量 Markdown 渲染：先转义，再只加有限标签，避免注入 */
+function inlineMd(s) {
+  return s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+          .replace(/`([^`]+)`/g, "<code>$1</code>")
+          .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+}
+function mdToHtml(src) {
+  const lines = esc(src).split(/\r?\n/);
+  const out = [];
+  let ul = false, ol = false, para = [];
+  const closeList = () => {
+    if (ul) { out.push("</ul>"); ul = false; }
+    if (ol) { out.push("</ol>"); ol = false; }
+  };
+  const flush = () => {
+    if (para.length) { out.push("<p>" + inlineMd(para.join("<br>")) + "</p>"); para = []; }
+  };
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line) { flush(); closeList(); continue; }
+    let m;
+    if ((m = line.match(/^#{1,4}\s+(.*)$/))) { flush(); closeList(); out.push("<h5>" + inlineMd(m[1]) + "</h5>"); continue; }
+    if (/^[-*•]\s+/.test(line)) {
+      flush(); if (ol) { out.push("</ol>"); ol = false; }
+      if (!ul) { out.push("<ul>"); ul = true; }
+      out.push("<li>" + inlineMd(line.replace(/^[-*•]\s+/, "")) + "</li>"); continue;
+    }
+    if ((m = line.match(/^\d+[.)]\s+(.*)$/))) {
+      flush(); if (ul) { out.push("</ul>"); ul = false; }
+      if (!ol) { out.push("<ol>"); ol = true; }
+      out.push("<li>" + inlineMd(m[1]) + "</li>"); continue;
+    }
+    if (/^>\s?/.test(line)) { flush(); closeList(); out.push("<blockquote>" + inlineMd(line.replace(/^>\s?/, "")) + "</blockquote>"); continue; }
+    if (/^(-{3,}|\*{3,})$/.test(line)) { flush(); closeList(); out.push("<hr>"); continue; }
+    closeList(); para.push(line);
+  }
+  flush(); closeList();
+  return out.join("");
+}
+
+function save() {
+  state.expert = state.expert || "";
+  localStorage.setItem(KEY + state.expert, JSON.stringify(state));
+  localStorage.setItem(CUR, state.expert);
+  updateProg();
+}
+function t1get(q) { return (state.t1[q] = state.t1[q] || {}); }
+function t2get(q) { return (state.t2[q] = state.t2[q] || { kp: {}, missing: "" }); }
+function t3get(q, l) { state.t3[q] = state.t3[q] || {}; return (state.t3[q][l] = state.t3[q][l] || {}); }
+
+function updateProg() {
+  const n1 = Object.values(state.t1).filter(x => x.score).length;
+  const n2 = Object.values(state.t2).filter(x => x.kp && Object.keys(x.kp).length).length;
+  let n3 = 0;
+  Object.values(state.t3).forEach(o => Object.values(o).forEach(a => { if (a.c) n3++; }));
+  $("#prog").textContent = `任务1 ${n1}/40 · 任务2 ${n2}/10 · 任务3 ${n3}/60`;
+}
+
+function seg(name, values, cur, cls) {
+  return `<span class="seg ${cls || ""}">` + values.map(v =>
+    `<button data-f="${name}" data-v="${v}" class="${String(cur) === String(v) ? "on" : ""}">${v}</button>`
+  ).join("") + `</span>`;
+}
+
+/* ---------------- 任务 1 ---------------- */
+function render1() {
+  const rows = EXP_DATA.task1.map((q, i) => {
+    const s = t1get(q.qid);
+    return `<tr><td class="muted">${i + 1}</td>
+      <td class="q">${esc(q.question)}<div class="muted">${q.qid}</div></td>
+      <td>${seg("t1score", [1, 2, 3, 4, 5], s.score, "")}</td>
+      <td>${seg("t1valid", ["Y", "N"], s.valid, "ok")}</td>
+      <td><input type="text" data-f="t1comment" data-q="${q.qid}" value="${esc(s.comment || "")}"
+           placeholder="有问题时写一句" style="width:100%"></td></tr>`;
+  }).join("");
+  $("#panel").innerHTML = `<div class="note">对每题判断：<b>代表性 1–5</b>（1 = 常识题，5 = 领域内确实棘手、需综合多篇文献）；
+    <b>题目是否成立</b>（Y/N，有歧义或问错对象选 N）；有问题在备注写一句。共 40 题，约 25 分钟。</div>
+    <table><thead><tr><th>#</th><th>题目</th><th>代表性</th><th>有效</th><th>备注</th></tr></thead>
+    <tbody>${rows}</tbody></table>`;
+  bind1();
+}
+
+function bind1() {
+  const segOn = (seg, v) => seg.querySelectorAll("button").forEach(b =>
+    b.classList.toggle("on", String(b.dataset.v) === String(v)));
+  $("#panel").querySelectorAll("button[data-f=t1score]").forEach(b => b.onclick = () => {
+    const id = b.closest("tr").querySelector(".q .muted").textContent.trim();
+    t1get(id).score = +b.dataset.v; save();
+    segOn(b.closest(".seg"), b.dataset.v);
+  });
+  $("#panel").querySelectorAll("button[data-f=t1valid]").forEach(b => b.onclick = () => {
+    const id = b.closest("tr").querySelector(".q .muted").textContent.trim();
+    t1get(id).valid = b.dataset.v; save();
+    segOn(b.closest(".seg"), b.dataset.v);
+  });
+  $("#panel").querySelectorAll("input[data-f=t1comment]").forEach(inp => inp.onchange = () => {
+    t1get(inp.dataset.q).comment = inp.value; save();
+  });
+}
+
+/* ---------------- 任务 2 ---------------- */
+function render2() {
+  $("#panel").innerHTML = `<div class="note">下面每题给出若干条"机器生成的参考答案要点"。请判断每条：
+    <b>必须</b>（缺了就算不完整）、<b>可选</b>（正确但非必需）、<b>错误</b>。并在每题末尾补充"还缺哪些必须要点"（确实不缺写"无"）。约 35 分钟。</div>` +
+    EXP_DATA.task2.map(q => {
+      const s = t2get(q.qid);
+      const kps = q.key_points.map(k => {
+        const v = s.kp[k.no] || "";
+        return `<div class="kp"><div class="muted" style="width:26px">#${k.no}</div>
+          <div class="txt">${esc(k.text)}</div>
+          ${seg("t2kp", ["必须", "可选", "错误"], v, "ok")}
+          <span style="display:none" class="kno">${k.no}</span></div>`;
+      }).join("");
+      return `<div class="qcard" data-q="${q.qid}">
+        <h3>${esc(q.question)}<span class="muted"> · ${q.qid}</span></h3>
+        ${kps}
+        <div style="margin-top:10px">
+          <div class="muted" style="margin-bottom:4px">还缺哪些必须要点？（1–3 条；不缺写"无"）</div>
+          <textarea data-f="t2miss" data-q="${q.qid}">${esc(s.missing || "")}</textarea>
+        </div></div>`;
+    }).join("");
+  bind2();
+}
+
+function bind2() {
+  const segOn = (seg, v) => seg.querySelectorAll("button").forEach(b =>
+    b.classList.toggle("on", String(b.dataset.v) === String(v)));
+  $("#panel").querySelectorAll(".qcard").forEach(card => {
+    const qid = card.dataset.q;
+    card.querySelectorAll("button[data-f=t2kp]").forEach(b => b.onclick = () => {
+      const kno = +b.closest(".kp").querySelector(".kno").textContent;
+      t2get(qid).kp[kno] = b.dataset.v; save();
+      segOn(b.closest(".seg"), b.dataset.v);
+    });
+    const ta = card.querySelector("textarea");
+    if (ta) ta.onchange = () => { t2get(qid).missing = ta.value; save(); };
+  });
+}
+
+/* ---------------- 任务 3 ---------------- */
+function render3() {
+  const q = EXP_DATA.task3[cur3];
+  const cards = q.answers.map(a => {
+    const s = t3get(q.qid, a.label);
+    return `<div class="ans">
+      <div class="hd">答案 ${a.label}</div>
+      <div class="bd ${mdOn ? "" : "raw"}">${mdOn ? mdToHtml(a.text) : esc(a.text)}</div>
+      <div class="ft">
+        <div class="row"><span class="lab">正确性</span>${seg("t3c", [1,2,3,4,5], s.c, "")}</div>
+        <div class="row"><span class="lab">证据</span>${seg("t3e", [1,2,3,4,5], s.e, "")}</div>
+        <div class="row"><span class="lab">覆盖</span>${seg("t3v", [1,2,3,4,5], s.v, "")}</div>
+        <div class="row"><label class="chk"><input type="checkbox" class="wrong" ${s.wrong ? "checked" : ""}>
+          含明确的地质事实错误</label></div>
+        <input type="text" class="notein" placeholder="备注（错在哪一句）" value="${esc(s.note || "")}">
+      </div></div>`;
+  }).join("");
+  const opts = EXP_DATA.task3.map((x, i) =>
+    `<option value="${i}" ${i === cur3 ? "selected" : ""}>${i + 1}. ${x.qid}</option>`).join("");
+  $("#panel").innerHTML = `<div class="note">同一题有 6 份来自不同方案的回答，顺序已打乱、方案名隐藏。
+    请<b>逐份独立</b>打分：正确性（1 核心错误 / 3 方向对但有错 / 5 正确）、证据（1 空泛 / 3 有证据但不具体 / 5 具体可核查）、
+    覆盖（1 答非所问 / 3 有遗漏 / 5 覆盖全部要求）。约 1.5 小时。</div>
+    <div class="nav">
+      <button id="prev">← 上一题</button>
+      <select id="sel">${opts}</select>
+      <span class="muted">第 ${cur3 + 1} / ${EXP_DATA.task3.length} 题</span>
+      <button id="next">下一题 →</button>
+      <label class="muted" style="margin-left:auto;display:flex;align-items:center;gap:5px;cursor:pointer">
+        <input type="checkbox" id="mdToggle" ${mdOn ? "checked" : ""}> 渲染 Markdown
+      </label>
+    </div>
+    <div class="qcard"><h3>${esc(q.question)}<span class="muted"> · ${q.qid}</span></h3></div>
+    <div class="ansgrid">${cards}</div>`;
+  bind3();
+}
+
+function bind3() {
+  const q = EXP_DATA.task3[cur3];
+  $("#prev").onclick = () => { cur3 = Math.max(0, cur3 - 1); render3(); window.scrollTo(0, 0); };
+  $("#next").onclick = () => { cur3 = Math.min(EXP_DATA.task3.length - 1, cur3 + 1); render3(); window.scrollTo(0, 0); };
+  $("#sel").onchange = e => { cur3 = +e.target.value; render3(); window.scrollTo(0, 0); };
+  const tg = $("#mdToggle");
+  if (tg) tg.onchange = e => { mdOn = e.target.checked; render3(); };
+
+  document.querySelectorAll(".ans").forEach((card, i) => {
+    const label = q.answers[i].label;
+    const st = () => t3get(q.qid, label);
+    const segOn = (seg, v) => seg.querySelectorAll("button").forEach(b =>
+      b.classList.toggle("on", String(b.dataset.v) === String(v)));
+    card.querySelectorAll("button[data-f=t3c]").forEach(b => b.onclick = () => { st().c = +b.dataset.v; save(); segOn(b.closest(".seg"), b.dataset.v); });
+    card.querySelectorAll("button[data-f=t3e]").forEach(b => b.onclick = () => { st().e = +b.dataset.v; save(); segOn(b.closest(".seg"), b.dataset.v); });
+    card.querySelectorAll("button[data-f=t3v]").forEach(b => b.onclick = () => { st().v = +b.dataset.v; save(); segOn(b.closest(".seg"), b.dataset.v); });
+    card.querySelector(".wrong").onchange = e => { st().wrong = e.target.checked; save(); };
+    card.querySelector(".notein").onchange = e => { st().note = e.target.value; save(); };
+  });
+}
+
+/* ---------------- 导出 ---------------- */
+function csvCell(v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; }
+function download(name, text) {
+  const blob = new Blob(["\ufeff" + text], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+}
+function exportT1() {
+  const head = ["expert_id","qid","type","question","representativeness_1to5","is_valid_question_Y/N","comment"];
+  const lines = [head.join(",")];
+  EXP_DATA.task1.forEach(q => {
+    const s = state.t1[q.qid] || {};
+    lines.push([csvCell(state.expert), q.qid, q.type, csvCell(q.question), s.score || "", s.valid || "",
+                 csvCell(s.comment || "")].join(","));
+  });
+  download("task1_question_rating.csv", lines.join("\n"));
+}
+function exportT2() {
+  const head = ["expert_id","qid","type","question","kp_no","key_point","verdict_必须/可选/错误"];
+  const lines = [head.join(",")];
+  EXP_DATA.task2.forEach(q => {
+    const s = state.t2[q.qid] || { kp: {} };
+    q.key_points.forEach(k => lines.push([csvCell(state.expert), q.qid, q.type, csvCell(q.question),
+      k.no, csvCell(k.text), (s.kp || {})[k.no] || ""].join(",")));
+  });
+  download("task2_keypoint_check.csv", lines.join("\n"));
+
+  const head2 = ["expert_id","qid","type","question","missing_points_请补充缺失的要点"];
+  const l2 = [head2.join(",")];
+  EXP_DATA.task2.forEach(q => {
+    const s = state.t2[q.qid] || {};
+    l2.push([csvCell(state.expert), q.qid, q.type, csvCell(q.question), csvCell(s.missing || "")].join(","));
+  });
+  setTimeout(() => download("task2_missing_points.csv", l2.join("\n")), 400);
+}
+function exportT3() {
+  const head = ["expert_id","qid","type","question","answer_label","answer_text",
+                "correctness_1to5","evidence_1to5","coverage_1to5","wrong_fact_Y/N","note"];
+  const lines = [head.join(",")];
+  EXP_DATA.task3.forEach(q => q.answers.forEach(a => {
+    const s = (state.t3[q.qid] || {})[a.label] || {};
+    lines.push([csvCell(state.expert), q.qid, q.type, csvCell(q.question), a.label, csvCell(a.text),
+      s.c || "", s.e || "", s.v || "", s.wrong ? "Y" : "", csvCell(s.note || "")].join(","));
+  }));
+  download("task3_blind_scoring.csv", lines.join("\n"));
+}
+
+/* ---------------- 初始化 ---------------- */
+$("#expert").value = state.expert || "";
+$("#expert").onchange = e => {
+  const id = e.target.value.trim();
+  save();                          // 先存旧编号下的数据
+  state = loadState(id);           // 再切到新编号
+  state.expert = id;
+  save();
+};
+$("#expAll").onclick = () => { exportT1(); exportT2(); exportT3(); toast("已导出 4 个 CSV（浏览器可能询问是否允许下载多个文件）"); };
+$("#reset").onclick = () => { if (confirm("清空当前专家编号下的所有评分？")) { const id = state.expert; state = { expert: id, t1: {}, t2: {}, t3: {} }; save(); render(); } };
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => {
+  tab = t.dataset.tab;
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));
+  render();
+});
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 2200); }
+function render() { tab === "1" ? render1() : tab === "2" ? render2() : render3(); }
+updateProg(); render();
+</script>
+</body>
+</html>

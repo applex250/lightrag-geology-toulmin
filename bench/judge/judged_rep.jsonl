@@ -1,0 +1,19 @@
+{"qid": "S2-03", "cond": "C4_rag_kg_toulmin", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "全面覆盖两种观点，证据含地点、层型与文献，未见事实错误。"}
+{"qid": "S1-07", "cond": "C1_closed", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "逆粒序定义颠倒，且将HPF沉积误作粗粒底载荷，关键构造遗漏。"}
+{"qid": "S5-07", "cond": "C4_rag_kg_toulmin", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确且有具体构造名称，但漏掉生物扰动缺失、米尺级逃逸构造、泥炭沼泽上倾限等关键判别依据。"}
+{"qid": "S2-02", "cond": "C6_oracle", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "两种解释的核心依据与参考一致，构造、数值和文献证据具体，覆盖完整。"}
+{"qid": "S2-01", "cond": "C2_rag", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "答对海啸回流，但将第二种误作地震重力流，漏超临界密度流及反沙丘/水跃证据。"}
+{"qid": "S1-08", "cond": "C1_closed", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "方向正确但交错层理倾角等细节有误，海洋/半咸水与低容纳空间部分缺失。"}
+{"qid": "S1-03", "cond": "C6_oracle", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "准确区分两类沉积，证据具体，覆盖相特征与垂向序列"}
+{"qid": "S5-07", "cond": "C1_closed", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "遗漏逃逸构造与滨岸上倾限，且误称滨岸相典型向上变细。"}
+{"qid": "S5-08", "cond": "C4_rag_kg_toulmin", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "区分框架正确，但遗漏退水期上覆交错层理与碳酸盐-硅质交替层。"}
+{"qid": "S1-04", "cond": "C4_rag_kg_toulmin", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "三案例均有具体证据，但Green River机制偏离参考、Balta漏前陆末期，覆盖不全。"}
+{"qid": "S1-07", "cond": "C3_rag_kg", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "构造列举具体，坡度作用正确；但未"}
+{"qid": "S2-06", "cond": "C5_rag_toulmin", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "趋势与两观点基本覆盖，但观点二未落到相对速率，且“向上变粗代表加深”表述有误"}
+{"qid": "S5-06", "cond": "C5_rag_toulmin", "correctness": 5, "evidence": 5, "coverage": 4, "wrong_fact": false, "rationale": "实例与判别证据具体，但漏平面-切向交错层理等上滩面标志，覆盖稍欠。"}
+{"qid": "S1-06", "cond": "C6_oracle", "correctness": 5, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "轴向快边缘慢及分选再改造均正确，证据较具体；未提及缺乏波浪构造的证据。"}
+{"qid": "S5-04", "cond": "C6_oracle", "correctness": 5, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "对称波纹与透镜状/板状通道沉积的区分准确，含构造名称与文献，但缺层位数值等细节，形态对比略泛。"}
+{"qid": "S3-04", "cond": "C3_rag_kg", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "遗漏Chakraborty案例及侵蚀率、排除法等关键要点，部分数据材料未载"}
+{"qid": "S1-02", "cond": "C4_rag_kg_toulmin", "correctness": 2, "evidence": 5, "coverage": 3, "wrong_fact": true, "rationale": "机制缺失且高角度上游堆积与参考低角度背集冲突"}
+{"qid": "S1-08", "cond": "C3_rag_kg", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "覆盖四问但漏干裂与双壳类扰动，证据多笼统且低容纳空间为推断"}
+{"qid": "S5-04", "cond": "C2_rag", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "混淆浊流/海滩沉积，遗漏透镜状、交错层理与砂泥比等通道特征"}

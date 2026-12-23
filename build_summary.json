@@ -1,0 +1,24 @@
+{
+ "when": "2026-11-30 15:18:58",
+ "docs_processed": 46,
+ "docs_failed": [],
+ "chunks": 1106,
+ "elapsed_min": 105.0,
+ "storages": {
+  "entities": 16307,
+  "relations": 25022,
+  "chunks": 1122,
+  "doc_status": {
+   "pending": 0,
+   "parsing": 0,
+   "analyzing": 0,
+   "processing": 0,
+   "preprocessed": 0,
+   "processed": 47,
+   "failed": 0,
+   "deleting": 0,
+   "all": 47
+  },
+  "docs_total": 47
+ }
+}

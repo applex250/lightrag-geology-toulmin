@@ -1,0 +1,29 @@
+{
+ "when": "2026-11-30 15:45:49",
+ "kb_dir": "E:\\RAGK\\ragkb\\kb_storage",
+ "entities": 15961,
+ "relations": 24765,
+ "types": {
+  "publication": 2538,
+  "sedimentarystructure": 1505,
+  "location": 1489,
+  "process": 1444,
+  "facies": 1356,
+  "person": 1275,
+  "depositionalsystem": 1226,
+  "stratigraphicunit": 817,
+  "material": 747,
+  "lithology": 682,
+  "concept": 679,
+  "measurement": 614,
+  "UNKNOWN": 562,
+  "method": 362,
+  "organization": 307,
+  "timeunit": 291,
+  "other": 59,
+  "geologicstructure": 3,
+  "sourcerock": 2,
+  "geologicalfeature": 2,
+  "faciès": 1
+ }
+}

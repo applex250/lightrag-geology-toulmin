@@ -1,0 +1,1327 @@
+{
+ "when": "2026-11-30 15:44:22",
+ "mode": "mix",
+ "top_k": 40,
+ "chunk_top_k": 20,
+ "questions": 13,
+ "hit@1": 0.846,
+ "hit@3": 1.0,
+ "hit@5": 1.0,
+ "mrr": 0.923,
+ "elapsed_s": 11.0,
+ "detail": [
+  {
+   "id": "Q01",
+   "q": "Kosi megafan 的决口改道历史与地貌演化",
+   "expect": [
+    "60e76cede630d8e6"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "60e76cede630d8e6",
+    "5f14822fcef0c7dc",
+    "60e76cede630d8e6",
+    "5f14822fcef0c7dc",
+    "60e76cede630d8e6",
+    "4949efb978812ba0",
+    "60e76cede630d8e6",
+    "4949efb978812ba0",
+    "60e76cede630d8e6",
+    "5f14822fcef0c7dc",
+    "60e76cede630d8e6",
+    "4949efb978812ba0",
+    "60e76cede630d8e6",
+    "5f14822fcef0c7dc",
+    "60e76cede630d8e6",
+    "1ba490e116b8e001",
+    "60e76cede630d8e6"
+   ],
+   "chunks": [
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\n## 7. Discussion\n\nThe megafans are important component of the aggradational basins and probable megafan deposits constitute a si"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nStetten, E., Baudin, F., Reyss, J.-L., Martinez, P., Charlier, K., Schnyder, J., Rabouille, C., Dennielou, "
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\n## 1. Introduction\n\nKosi megafan is one of the important examples of megafans occurring in the Ganga plain (Fig. 1; Geddes, 1960"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nFigure 5. (A) Packages of interbedded sandstone and siltstone with broad upslope-inclined stratification wi"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\nThe mountain-fed main Kosi channel at the western extremity of the megafan is braided up to the central part of the megafan and "
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\n> Wang 2018.\n\nFLUVIAL FAN ARCHITECTURE, FACIES, AND INTERACTION WITH LAKE: LESSONS LEARNED FROM THE SUNNYSIDE DELTA INTERVAL OF THE GREEN RIVER FORMATION, UINTA BASIN, UTAH\n\nc Copyright by Jianqiao Wang, 20"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\nFig. 11. A conceptual line drawing that shows a semi-conical megafan surface and possible ways of channel migration on it. (a) P"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nSingh, A., and Bhardwaj, B.D., 1991, Fluvial facies model of the Ganga River sediments, India: Sedimentary Geology, v. 72, p. 135–146.\n\nSingh, H., Parkash, B., and Gohain, K., 1993, Facies analysis of the K"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\nThus, there is a need to re-examine and critically evaluate the data from the Kosi megafan in the light of the present day under"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nNumerical dating using detrital-zircon geochronology provides a powerful tool to determine the timing of se"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\n> Chakraborty et al. 2010.\n\n## abstract\n\nIt has been proposed that the Kosi River continuously migrated >113 km westward across "
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nShukla, U.K., Singh, I.B., Sharma, M., and Sharma, S., 2001, A model of alluvial megafan sedimentation: Ganga Megafan: Sedimentary Geology, v. 144, p. 243–262.\n\nSimons, D.B., Richardson, E. V., and Nordin, "
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\nThe abundance of w5 m thick lateral accretion deposits in the north-central part of the megafan, as observed during the prelimin"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nFigure 8. (A) Cross-section of stratigraphy in the vicinity of Downes Point on Hornby Island, constructed f"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\n| Geomorphic characters |   | Description | Remarks |\n| --- | --- | --- | --- |\n| Area |   | ~10,351 Km2 | -- |\n| Slope of megaf"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nthe late Paleocene–early Eocene (chrons C24n-C25n): Paleoceanography and Paleoclimatology, v. 18, no. 4, https://doi"
+    },
+    {
+     "file_path": "Chakraborty et al._2010_Kosi megafan Historical records, geomorphology and the recent avulsion of the Kosi River.pdf",
+     "content": "[Kosi megafan: Historical records, geomorphology and the recent avulsion of the Kosi River]\n## 5. Old maps of the Kosi river\n\nAbout 28 old maps with publication dates varying between 1760 and 1960 (Table 1) were examined"
+    }
+   ]
+  },
+  {
+   "id": "Q02",
+   "q": "Miocene Lake Pannon 扇三角洲的进积与退积过程",
+   "expect": [
+    "fe6dfdbb1c95299b"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "fe6dfdbb1c95299b",
+    "bbf6637069f551a9",
+    "c4188c5facb7b174",
+    "fe6dfdbb1c95299b",
+    "45816ff3af16d12e",
+    "fe6dfdbb1c95299b",
+    "4949efb978812ba0",
+    "bbf6637069f551a9",
+    "fe6dfdbb1c95299b",
+    "a9112a0d25dcad96",
+    "fe6dfdbb1c95299b",
+    "4949efb978812ba0",
+    "fe6dfdbb1c95299b",
+    "ff9c50b0967d127a",
+    "1c8fcf9667b0406c",
+    "1c8fcf9667b0406c",
+    "75b45fa7e1f8a1dc",
+    "fe6dfdbb1c95299b"
+   ],
+   "chunks": [
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\nThe transition of the Middle and Late Miocene is marked by a base level fall and isolation of the PBS from "
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\nFigure 1. (A) Location of the Bohai Bay Basin in China. (B) Tectonic units of the Bohai Bay Basin. (C) Tectonic units and a south-to-"
+    },
+    {
+     "file_path": "Heldreich et al._2017_Challenges in characterizing subsurface paralic reservoir geometries a detailed case study of the M.pdf",
+     "content": "[Challenges in characterizing subsurface paralic reservoir geometries: a detailed case study of the Mungaroo Fo]\n> Heldreich et al. 2017.\n\n## Geological setting\n\nThe Northern Carnarvon Basin is one of four major sediment"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\n| Code | Lithology, structure, texture and geometry | Depositional processes |\n| --- | --- | --- |\n| Gmm | "
+    },
+    {
+     "file_path": "Ghienne et al._2010_Late Ordovician climbing‐dune cross‐stratification a signature of outburst floods in proglacial out.pdf",
+     "content": "[Late Ordovician climbing-dune cross-stratification: a signature of outburst floods in proglacial outwash envir]\n## Palaeoglacial and depositional setting\n\nFacies sequences including CDCS described in this paper belong t"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\n> Sujan et al. 2023.\n\n## Introduction\n\nRifting of basins represents a fundamental process that influences t"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nThe fluvial megafan model was firstly well illustrated by Shukla et al. (2001) using Ganga Megafan. A systematic channel style change from braided, to anastomosing, to meandering channels due to a decreasin"
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\n| System | Series | Stratigraphy |   |   | Age (Ma) | Thickness (m) | Lithology | Sedimentary Environment | Main Source Rocks | Reser"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\nSuch a switch in the depositional settings is a characteristic feature in the Pannonian Basin System (Baláz"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\n## ABSTRACT\n\nThe 3-km-wide Messina Strait divides Sicily from the Italian peninsula, representing one of th"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\nFig. 8. Reflection seismic line 820/00, interpretation according to Rybár and Kotulová (2023), modified. Sh"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\n## 2.6.5 Heterolithic Aggradational Channel Lithosomes\n\nDescription: Heteroltithic aggradational channel lithosomes consist of interbedded dm to m thick sandstones and dm thick mudstones that fill scours up"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\nGeneral bathymetric regressive deltaic succession of the Beladice Fm., sourced mainly by the paleo-Danube r"
+    },
+    {
+     "file_path": "Fielding_2016_Sedimentological evidence for rotation of the.pdf",
+     "content": "[Sedimentological evidence for rotation of the Early Permian Nambucca block (eastern Australia)]\n## Interpretation\n\nThe coarse-grained, stratified nature of much of facies association A suggests that it formed in the pro"
+    },
+    {
+     "file_path": "Amorosi_2023_Late Quaternary sedimentary record of estuarine.pdf",
+     "content": "[Late Quaternary sedimentary record of estuarine incised-valley filling and interfluve flooding: The Manfredoni]\nGlacio-eustatic fluctuations superposed on this ongoing phase of regional uplift punctuated the overall reg"
+    },
+    {
+     "file_path": "Amorosi_2023_Late Quaternary sedimentary record of estuarine.pdf",
+     "content": "[Late Quaternary sedimentary record of estuarine incised-valley filling and interfluve flooding: The Manfredoni]\nThe development of an open-marine environment testifies to the filling of the valleys, with subsequent basi"
+    },
+    {
+     "file_path": "Dillinger et al._2024_Architecture and history of uranium-bearing Palaeocene–Eocene strata deposited on the eastern margin.pdf",
+     "content": "[Architecture and history of uranium-bearing Palaeocene–Eocene strata deposited on the eastern margin of the Pe]\n## 6.2. Allogenic controls on deposition\n\nThe Palaeocene–lower Eocene sedimentary fill of the Chu-Sarysu Ba"
+    },
+    {
+     "file_path": "Sujan et al._2023_Surviving from transgression to regression of Lake Pannon Fan deltas of the Nemcinany Fm. persisted.pdf",
+     "content": "[Surviving from transgression to regression of Lake Pannon: Fan deltas of the Nemčiňany Fm. persisted across th]\ndebris floods with high bedload transport, causing that almost all grain sizes were transported and deposit"
+    }
+   ]
+  },
+  {
+   "id": "Q03",
+   "q": "海滩面超临界回流形成的 backset lamination",
+   "expect": [
+    "8993883851c418ad"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "8993883851c418ad",
+    "ee0b775f3ba19ab6",
+    "8993883851c418ad",
+    "674f951460b6d601",
+    "8993883851c418ad",
+    "299d985a96eee774",
+    "8993883851c418ad",
+    "776731eacf8e37fe",
+    "8993883851c418ad",
+    "9a7a8d398714488b",
+    "8993883851c418ad",
+    "c2c4cf7cb31fd143",
+    "8993883851c418ad",
+    "cfaff99925271a43",
+    "8993883851c418ad",
+    "776731eacf8e37fe",
+    "8993883851c418ad",
+    "299d985a96eee774",
+    "8993883851c418ad"
+   ],
+   "chunks": [
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nlies immediately seaward of, FA1 and is therefore interpreted to be the result of deposition in a proximal "
+    },
+    {
+     "file_path": "Lang et al._2017_Erosion and deposition by supercritical density flows during channel avulsion and backfilling Field.pdf",
+     "content": "[Erosion and deposition by supercritical density flows during channel avulsion and backfilling: Field examples ]\nFig. 14. Seismic section from the Limón Backarc Basin, showing Pleistocene to recent channel-levée systems,"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nA detailed sedimentological analysis provided significant insights into the main physical processes active "
+    },
+    {
+     "file_path": "Lang and Winsemann_2013_Lateral and vertical facies relationships of bedforms deposited by aggrading supercritical flows Fr.pdf",
+     "content": "[Lateral and vertical facies relationships of bedforms deposited by aggrading supercritical flows: From cyclic ]\nThe close association of laterally extensive stationary antidune deposits and humpback dunes seems to be a "
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nFig. 4. Representative outcrop photos of the prox imal upper shoreface facies association (FA2). Where pres"
+    },
+    {
+     "file_path": "Postma and Kleverlaan_2018_Supercritical flows and their control on the architecture and facies of small-radius sand-rich fan l.pdf",
+     "content": "[Supercritical flows and their control on the architecture and facies of small-radius sand-rich fan lobes]\nFig, 9. Multiple flow events in the supra-fan of the orange system: (A) Line drawing oflateral variation in sedim"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\n## 3. Methods\n\nA detailed sedimentological investigation of a vertical exposure oriented roughly normal to "
+    },
+    {
+     "file_path": "Slootman et al._2021_The depositional signature of high-aggradation chute-and-pool bedforms The build-and-fill structure.pdf",
+     "content": "[The depositional signature of high-aggradation chute-and-pool bedforms: The build-and-fill structure]\n## Observations\n\nIn this exposure (Fig. 10A), the up to 3 m thick unit C28 is underlain by the bioturbated unit B27 o"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\n> Di Celma et al. 2020.\n\nResearch paper\n\n## ABSTRACT\n\nBedforms and resulting sedimentary structures of inte"
+    },
+    {
+     "file_path": "Slootman et al._2019_Evolution of a carbonate delta generated by gateway-funnelling of episodic currents.pdf",
+     "content": "[Evolution of a carbonate delta generated by gateway-funnelling of episodic currents]\n| Facies | Texture | Bedding | Primary sedimentary structures | Bioturbation | Composition | Interpretation |\n| --- | --- | --- | --- "
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nThe authors thank the University Studies Educational Leave program at James Madison University for awarding"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nInterpretation. The upstream-accretion sets are interpreted as bar-scale clinoforms (sensu Mohrig et al., 2"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nIn high-energy nearshore deposits, scouring and filling of gutter casts are processes attributed to strong "
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\nInterpretation: The bedforms of F4 are interpreted as antidunes, based on the undulating, symmetrical, sinu"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nInterpretation: Based on its position in an overall prograding succession, with distal upper shoreface sand"
+    },
+    {
+     "file_path": "Slootman et al._2021_The depositional signature of high-aggradation chute-and-pool bedforms The build-and-fill structure.pdf",
+     "content": "[The depositional signature of high-aggradation chute-and-pool bedforms: The build-and-fill structure]\n## Filling of the trough\n\nDeposition from the hydraulic jump is marked by the preferential fallout of coarse sediment"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nThese conglomerates exhibit considerable lateral variations in both texture and bedding characteristics, an"
+    },
+    {
+     "file_path": "Postma and Kleverlaan_2018_Supercritical flows and their control on the architecture and facies of small-radius sand-rich fan l.pdf",
+     "content": "[Supercritical flows and their control on the architecture and facies of small-radius sand-rich fan lobes]\n## 4.2.1. Description\n\nDeposits of facies association 2 both truncate and conformably overlie the distal-fan lobe"
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\n## 4.3. Facies association 3 (FA3): distal upper shoreface sandstones\n\nDescription: This facies association"
+    }
+   ]
+  },
+  {
+   "id": "Q04",
+   "q": "Chicxulub 撞击喷出物与海啸回流沉积中的恐龙化石",
+   "expect": [
+    "099a62c7ab3a83b1"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "099a62c7ab3a83b1",
+    "a9112a0d25dcad96",
+    "099a62c7ab3a83b1",
+    "a9112a0d25dcad96",
+    "099a62c7ab3a83b1",
+    "a9112a0d25dcad96",
+    "099a62c7ab3a83b1",
+    "e87fbc8542990042",
+    "099a62c7ab3a83b1",
+    "60038196301eb420",
+    "099a62c7ab3a83b1",
+    "5f14822fcef0c7dc",
+    "099a62c7ab3a83b1",
+    "f00fd61e502229ed",
+    "099a62c7ab3a83b1",
+    "a9112a0d25dcad96",
+    "099a62c7ab3a83b1",
+    "e87fbc8542990042",
+    "099a62c7ab3a83b1"
+   ],
+   "chunks": [
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\nThe side by side occurrence of compositionally distinct phases and schlieren of one phase intermingled with"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\nThe geological history of many world areas reveals numerous and important episodes of narrowing of oceanogr"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\n3 The pulse-like appearance of impact ejecta spherules at the base of the event deposit suggests that the t"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\n(Figs. 16A and 16D). Bedding, indistinctly visible within the deposits, indicates down-lap strata terminati"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\nWhile the ejecta material in unit 1 derived from the Chicxulub impact via ballistic airfall, the large vari"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\nIn particular, the discrimination between ebb and flood tidal phases from the rock record of ancient strait"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\n4 Many ejecta spherules are rich in calcite. The calcite either has an emulsion-like texture within the sph"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n2005, 2006, 2008). Wave-dominated tidal flats preferentially preserve wave-produced sedimentary structures (Mukherjee et al., 1987; Chakrabarti, 2005;"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\nSeparately, each of the sedimentary characteristics of the K-Pg deposit outlined above can be attributed to"
+    },
+    {
+     "file_path": "Custódio_2017_The transgressive-regressive cycle of the.pdf",
+     "content": "[The transgressive-regressive cycle of the Romualdo Formation (Araripe Basin): Sedimentary archive of the Early]\nThe sequence shows a progradational pattern, but the upper facies are commonly not preserved because of ero"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\n> Schulte et al. 2012.\n\n## ABSTRACT\n\nThe La Popa Basin in north-eastern Mexico features outstanding, contin"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nFigure 5. (A) Packages of interbedded sandstone and siltstone with broad upslope-inclined stratification wi"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\n## INTRODUCTION – THE CRETACEOUS– PALAEOGENE BOUNDARY AND THE CHICXULUB IMPACT\n\nThe >180 km sized Chicxulub"
+    },
+    {
+     "file_path": "Selley_1995_Ancient Sedimentary Environments.pdf",
+     "content": "[Ancient Sedimentary Environments and their sub-surface diagnosis]\nTerrestrial equilibrial surfaces may be marked by palaeosols that may include cemented horizons of caliche, ferrocrete, or silcrete. As discussed in Chap"
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\nInterpretation: The large scours and channels at the base of the event deposit are attributed to subaqueous"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\nFacies B2 consists of cross-stratified mixed arenites (Fig. 9A). They include siliciclastic coarse to fine "
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\n## Implications from Chicxulub ejecta petrography\n\nConsidering the shape, texture and composition of the ej"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n> MacNaughton et al. 2019.\n\n## ABSTRACT\n\nIn central Wisconsin, Cambrian strata of the Elk Mound Group record deposition on open-coast, wave-dominated "
+    },
+    {
+     "file_path": "Schulte et al._2012_Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous-Pala.pdf",
+     "content": "[Tsunami backwash deposits with Chicxulub impact ejecta and dinosaur remains from the Cretaceous–Palaeogene bou]\nFocussing on the more than 50 K-Pg boundary sites that are known from the area around the Gulf of Mexico, f"
+    }
+   ]
+  },
+  {
+   "id": "Q05",
+   "q": "Marnoso-arenacea 组 Contessa 关键层的局限-反射巨浊积岩",
+   "expect": [
+    "001c21cfb2c1454a"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "001c21cfb2c1454a",
+    "9a7a8d398714488b",
+    "001c21cfb2c1454a",
+    "ee0b775f3ba19ab6",
+    "001c21cfb2c1454a",
+    "4949efb978812ba0",
+    "001c21cfb2c1454a",
+    "9a7a8d398714488b",
+    "001c21cfb2c1454a",
+    "001c21cfb2c1454a",
+    "001c21cfb2c1454a",
+    "966b8a0990ac547d",
+    "001c21cfb2c1454a",
+    "c4188c5facb7b174",
+    "001c21cfb2c1454a",
+    "c2c4cf7cb31fd143",
+    "001c21cfb2c1454a",
+    "966b8a0990ac547d"
+   ],
+   "chunks": [
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nturbidity current characterizing the bipartite flow able to deposit the MT5 (Labaume et al., 1987; Mutti et"
+    },
+    {
+     "file_path": "Slootman et al._2019_Evolution of a carbonate delta generated by gateway-funnelling of episodic currents.pdf",
+     "content": "[Evolution of a carbonate delta generated by gateway-funnelling of episodic currents]\n| Facies | Texture | Bedding | Primary sedimentary structures | Bioturbation | Composition | Interpretation |\n| --- | --- | --- | --- "
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nIn particular, Tinterri et al., 2016 proposed a depositional model based on the studies carried out over th"
+    },
+    {
+     "file_path": "Lang et al._2017_Erosion and deposition by supercritical density flows during channel avulsion and backfilling Field.pdf",
+     "content": "[Erosion and deposition by supercritical density flows during channel avulsion and backfilling: Field examples ]\nFig. 6. Facies architecture oflarge-scale amalgamated scour fills at the Punta las Tablas section (Nicaragu"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\n## 3.1 The Contessa Key Bed (Marnoso-arenacea Formation) 3.1.1 Introduction\n\nThe Contessa Key bed (CKB, Ren"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\n## 4.6.3.2 Facies Association 3.2: Interbedded Siliciclastic and Carbonate Mudstone and Sandstone\n\nThis facies association consists of cm to 1 m thick very-fine grained sandstones (F12) and greenish grey or"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nConversely, the facies characterized by the alternation of reversing ripples and vergent convolute laminae "
+    },
+    {
+     "file_path": "Slootman et al._2019_Evolution of a carbonate delta generated by gateway-funnelling of episodic currents.pdf",
+     "content": "[Evolution of a carbonate delta generated by gateway-funnelling of episodic currents]\n## Interpretation\n\nThe sigmoidal stratification forming interwoven lenticular sets (Facies C1), conglomeratic scour and fill structure"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nThe Solignano Flysch beds (Fi 9) are very similar to those described in the Verghereto area and thus are in"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nThe first laboratory experiments available in the literature focused on the processes related to lateral (K"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nThe third upper sandstone unit is composed of two main facies indicated as B2 and C in Figures 2D, 3, 6 and"
+    },
+    {
+     "file_path": "Kirschbaum and Hettinger_2004_Facies analysis and sequence stratigraphic framework of Upper Campanian strata (Neslen and Mount Gar.pdf",
+     "content": "[Facies Analysis and Sequence Stratigraphic Framework of Upper Campanian Strata (Neslen and Mount Garfield Form]\n## Maximum Flooding Surface\n\nThe maximum flooding surface is interpreted within a thin tongue of marine sha"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\nIn particular, as for the CKB, the presence of various finegrained drapes (i.e., rebound layers) allows the"
+    },
+    {
+     "file_path": "Heldreich et al._2017_Challenges in characterizing subsurface paralic reservoir geometries a detailed case study of the M.pdf",
+     "content": "[Challenges in characterizing subsurface paralic reservoir geometries: a detailed case study of the Mungaroo Fo]\n## FA 10: pro-delta\n\nDescription. FA 10 is dominated by mudstone, siltstone and thinly interbedded muddy he"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\n## 3.1.3 Interpretation\n\nBased on the facies descriptions the CKB can be interpreted as a typical contained"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\n| Facies | % | Textures | Structures | Width (W)/Thickness (T) | Interpretation |\n| --- | --- | --- | --- |"
+    },
+    {
+     "file_path": "Tinterri et al._2022_Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminth.pdf",
+     "content": "[Contained-Reflected Megaturbidites of the Marnoso-arenacea Formation (Contessa Key Bed) and Helminthoid Flysch]\n> Tinterri et al. 2022. DOI: 10.3389/feart\n\n## 1 INTRODUCTION\n\nContained-reflected beds deposited by fully "
+    },
+    {
+     "file_path": "Kirschbaum and Hettinger_2004_Facies analysis and sequence stratigraphic framework of Upper Campanian strata (Neslen and Mount Gar.pdf",
+     "content": "[Facies Analysis and Sequence Stratigraphic Framework of Upper Campanian Strata (Neslen and Mount Garfield Form]\n## Highstand Systems Tract\n\nA single parasequence (unit 19, fig. 20) at the Coal Gulch and Fruita Mine sect"
+    }
+   ]
+  },
+  {
+   "id": "Q06",
+   "q": "Green River 组始新世气候与湖相旋回",
+   "expect": [
+    "1ba490e116b8e001"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "1ba490e116b8e001",
+    "c2c4cf7cb31fd143",
+    "1ba490e116b8e001",
+    "c2c4cf7cb31fd143",
+    "1ba490e116b8e001",
+    "b097f688f6680d85",
+    "1ba490e116b8e001",
+    "b097f688f6680d85",
+    "1ba490e116b8e001",
+    "1ba490e116b8e001",
+    "1ba490e116b8e001",
+    "c2c4cf7cb31fd143",
+    "1ba490e116b8e001",
+    "c2c4cf7cb31fd143",
+    "1ba490e116b8e001",
+    "1ba490e116b8e001",
+    "1ba490e116b8e001",
+    "a9112a0d25dcad96"
+   ],
+   "chunks": [
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nGeological Society of America Bulletin\nand Carroll (2015); 3Smith et al. (2010). PETM—Paleocene/Eocene Th resented w"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nRay, S. and Chakraborty, T. (2002) Lower Gondwana f luvial succession of the Pench-Kanhan valley, India: st"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nThe stratigraphic record of the Green River Formation in the Uinta Basin corroborates lithologic and climate proxy m"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nThe oblique upstream-accretion and lateralaccretion sets with muddy toes (lithosome 2.2; Fig. 12K) are also"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\n> Birgenheier et al. 2019.\n\n## ABSTRACT\n\nIn light of a modern understanding of early Eocene greenhouse climate fluct"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\nXue, L., 1997, Depositional cycles and evolution of the Paleogene Wilcox Strata, Gulf of Mexico Basin, Texas: AAPG Bulletin, v. 81, no. 6, p. 937–653, doi:10.1306 /522B49A1"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nSexton, P.F., Norris, R.D., Wilson, P.A., Pälike, H., Westerhold, T., Röhl, U., Bolton, C.T., and Gibbs, S., 2011, E"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\nSea-level change based on isotope analysis has been fairly well documented in the Neogene. However, variation of sediment supply has been only loosely documented and is sti"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nthe late Paleocene–early Eocene (chrons C24n-C25n): Paleoceanography and Paleoclimatology, v. 18, no. 4, https://doi"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nInterpretation. FA5 is interpreted as low energy carbonate ramp deposits. F5.1 is interpreted as deposited in the su"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nThe late Paleocene through early Eocene was a greenhouse period in which global temperatures rose, culminating in th"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\n| Facies | % | Textures | Structures | Width (W)/Thickness (T) | Interpretation |\n| --- | --- | --- | --- |"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nA\nB\nFigure 1. Stratigraphy of Green River Formation (GRF), Uinta Basin, Utah, USA using known age constraints, as co"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nInterpretation. The steep accretion sets are interpreted as bar-scale clinoforms (sensu Mohrig et al., 2000"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nFrom the age constraints available, it is evident that fluvial-lacustrine deposition of the middle Green River Forma"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nCarbonate dominated intervals within package 2 on the basin margin contain littoral to sublittoral carbonate deposit"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nInterpretation. By association with F5.2, organic rich carbonate mudstone, FA6 is interpreted as also deposited in t"
+    },
+    {
+     "file_path": "Longhitano_2018_Between Scylla and Charybdis (part 2) The sedimentary dynamics of the ancient, Early Pleistocene Me.pdf",
+     "content": "[BETWEEN SCYLLA AND CHARYBDIS (PART 2): THE SEDIMENTARY DYNAMICS OF THE ANCIENT, EARLY PLEISTOCENE MESSINA STRA]\nIn particular, the discrimination between ebb and flood tidal phases from the rock record of ancient strait"
+    }
+   ]
+  },
+  {
+   "id": "Q07",
+   "q": "Cambrian wave-dominated tidal-flat deposits in central Wisconsin",
+   "expect": [
+    "e87fbc8542990042"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "e87fbc8542990042",
+    "b097f688f6680d85",
+    "e87fbc8542990042",
+    "966b8a0990ac547d",
+    "e87fbc8542990042",
+    "1ee6e3549acdce4e",
+    "e87fbc8542990042",
+    "4949efb978812ba0",
+    "e87fbc8542990042",
+    "b097f688f6680d85",
+    "e87fbc8542990042",
+    "f00fd61e502229ed",
+    "e87fbc8542990042",
+    "e87fbc8542990042",
+    "e87fbc8542990042",
+    "e87fbc8542990042",
+    "e87fbc8542990042",
+    "e87fbc8542990042"
+   ],
+   "chunks": [
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n> MacNaughton et al. 2019.\n\n## ABSTRACT\n\nIn central Wisconsin, Cambrian strata of the Elk Mound Group record deposition on open-coast, wave-dominated "
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n• Transgressive coasts can be either estuaries (with significant river supply from proximal end) or barrier and lagoon depositional systems (without significant river inflo"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\ndescribes quartz-arenite strata of the Cambrian Elk Mound Group, central Wisconsin (Fig. 1A), that contain sedimentary and biogenic structures indicat"
+    },
+    {
+     "file_path": "Kirschbaum and Hettinger_2004_Facies analysis and sequence stratigraphic framework of Upper Campanian strata (Neslen and Mount Gar.pdf",
+     "content": "[Facies Analysis and Sequence Stratigraphic Framework of Upper Campanian Strata (Neslen and Mount Garfield Form]\nOn the depositional-dip outcrop section (pl. 1), a progradational shoreface parasequence set is observed at"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n## Shallow channels\n\nThe flats (Facies 1) were dissected by shallow, mostly straight channels, within which dunes and current ripples migrated (Facies"
+    },
+    {
+     "file_path": "Shiers et al._2017_Response of A Coal-Bearing Coastal-Plain Succession To Marine Transgression Campanian Neslen Format.pdf",
+     "content": "[RESPONSE OF A COAL-BEARING COASTAL-PLAIN SUCCESSION TO MARINE TRANSGRESSION:CAMPANIAN NESLEN FORMATION, UTAH, ]\nThe Neslen Formation has been subdivided into three zones based on the occurrence of coal and laterally ext"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nContinued transgression deposited interbedded sandstone and shale of the Eau Claire Formation (Fig. 1B) (Cedaria and Crepicephalus zones: Miaolingian;"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nMorgan, C.D., 2003, Geologic guide and road logs of the willow creek, indian, soldier creek, nine mile, gate, and desolation canyons, uinta basin, utah (OFR-407).\n\nMorgan, C.D., and Bereskin, S.R., 2003, Ch"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nThe Krukowski and Nemke families, Ben Noac, and local quarry owners, quarry workers and farmers are thanked for granting access and sharing knowledge."
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n1. The transgressive–regressive cycles, on a thickness scale of normal shelf deltas (30–80 m [98–262 ft]), are widespread and easily recognized between closely spaced wells"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nFig. 10. Fossils. (A) Plan view of bed bottom bearing a large specimen of Protichnites. (B) Plan view of bed surface bearing darker-coloured disc-shap"
+    },
+    {
+     "file_path": "Selley_1995_Ancient Sedimentary Environments.pdf",
+     "content": "[Ancient Sedimentary Environments and their sub-surface diagnosis]\n7 Linear terrigenous shorelines 163\nIntroduction: recent linear terrigenous shorelines 163\nCretaceous shorelines of the Rocky Mountains, USA: description"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nFig. 2. Regional and local Elk Mound Group palaeocurrent data. Top and right side of diagram provide regional context for Blackberry Hill analyses (le"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nConsidering the palaeogeography, WSWdirected channel flow was seaward, possibly indicating fluvial flow, ebb tides or storm runoff. Given the prevalen"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nFig. 12. Facies 2: (A) Oblique-plan view of a complete channel (light grey) which contains Climactichnites trackways which continue over the levee and"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n2005, 2006, 2008). Wave-dominated tidal flats preferentially preserve wave-produced sedimentary structures (Mukherjee et al., 1987; Chakrabarti, 2005;"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nA number of ancient successions can be exam ined with the Blackberry Hill model in mind. Similar deposits may have been widespread during deposition o"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\n## Interpretation\n\nDeposition of Facies 3 was by settling from the water column; the mud may have come from multiple sources. It may have been carried"
+    }
+   ]
+  },
+  {
+   "id": "Q08",
+   "q": "Ganges 河流量变率与沉积构造的定量关系",
+   "expect": [
+    "8d95f1c91fc9b58a"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "8d95f1c91fc9b58a",
+    "b097f688f6680d85",
+    "8d95f1c91fc9b58a",
+    "8081101a886612dd",
+    "8d95f1c91fc9b58a",
+    "bbf6637069f551a9",
+    "8d95f1c91fc9b58a",
+    "4949efb978812ba0",
+    "8d95f1c91fc9b58a",
+    "c2c4cf7cb31fd143",
+    "8d95f1c91fc9b58a",
+    "db141f629d2c19cb",
+    "8d95f1c91fc9b58a",
+    "0a767b18365d0ad6",
+    "8d95f1c91fc9b58a",
+    "776731eacf8e37fe",
+    "8d95f1c91fc9b58a",
+    "c2c4cf7cb31fd143"
+   ],
+   "chunks": [
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n## 2.2 Floods of the Ganges River\n\nAccretion within the Ganges-Brahmaputra river basin primarily originates"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\nGalloway, W. E., T. L. Whiteaker, and P. Ganey-Curry, 2011, History of Cenozoic North American drainage basin evolution, sediment yield, and accumulation in the Gulf of Mex"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\nIn contrast to the main channel (channel and bar) deposits, the channel margin sediments of the Ganges Rive"
+    },
+    {
+     "file_path": "Zellman et al._2020_TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS O.pdf",
+     "content": "[TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS OF THE PALE]\nFacies Association 2 Interpretation.—The dominance of UFR sedimentary structures in erosionally based amalg"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n## 2 Geological setting of the Ganges River\n\nThe Ganges River, the Brahmaputra River and the Meghna River t"
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\nShanmugam, G., 2013, New perspectives on deep-water sandstones: Implications: Petroleum Exploration and Development, v. 40, no. 3, p."
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n## 1 Introduction\n\nClimate plays a dominant role in the control of fluvial successions (Fielding et al., 20"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nMorgan, C.D., 2003, Geologic guide and road logs of the willow creek, indian, soldier creek, nine mile, gate, and desolation canyons, uinta basin, utah (OFR-407).\n\nMorgan, C.D., and Bereskin, S.R., 2003, Ch"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\nThere is variability within this LF, as it may contain one or a number of the following LFs from the base u"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nLatrubesse, E.M., Stevaux, J.C. and Sinha, R. (2005) Tropical rivers: Geomorphology, 70, 187–206.\n\nLeclair,"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n## 5.4 LF 4 – Deposits left by regular waning flows including collapsing flows\n\nDescription. LF 4, which is"
+    },
+    {
+     "file_path": "Soutter et al._2021_The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological.pdf",
+     "content": "[The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological Implicatio]\nNatural turbidity currents are notoriously difficult to observe with only a few studies collecting direct f"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\nIn rivers with high COV values, the deposits are characterized by a paucity of macroforms, abundant, superc"
+    },
+    {
+     "file_path": "Peng et al._2017_Transition from storm wave-dominated outer shelf to gullied upper slope The mid-Pliocene Orinoco sh.pdf",
+     "content": "[Transition from storm wave-dominated outer shelf to gullied upper slope: The mid-Pliocene Orinoco shelf margin]\nSteel, 2009; Deibert et al., 2003) or river-dominated shelf-edge deltas that have only modest supply or lac"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n(4) The lowly-variable rivers described here are different from rivers with COV values based on the abundan"
+    },
+    {
+     "file_path": "Slootman et al._2021_The depositional signature of high-aggradation chute-and-pool bedforms The build-and-fill structure.pdf",
+     "content": "[The depositional signature of high-aggradation chute-and-pool bedforms: The build-and-fill structure]\nSuch hybrid bedforms develop in trains of antidunes marked by the occasional breaking of inphase waves (Fig. 1). In t"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n> Shan et al. 2021. DOI: 10.1144/jgs2020-094\n\n## Manuscript version: Accepted Manuscript\n\nThis is a PDF of "
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nOno, K., Plink-Bjorklund, P.€ , Eggenhuisen, J.T. and Cartigny, M.J.B. (2019), Froude supercritical flow pr"
+    }
+   ]
+  },
+  {
+   "id": "Q09",
+   "q": "短暂性河流末端朵体的相分布与沉积构型",
+   "expect": [
+    "4a6b1dc2e541757d"
+   ],
+   "rank": 2,
+   "retrieved": [
+    "9a2241a56ba4d825",
+    "4a6b1dc2e541757d",
+    "8081101a886612dd",
+    "9a2241a56ba4d825",
+    "4a6b1dc2e541757d",
+    "9a2241a56ba4d825",
+    "9a2241a56ba4d825",
+    "1ba490e116b8e001",
+    "9a2241a56ba4d825",
+    "9a2241a56ba4d825",
+    "8081101a886612dd",
+    "9a2241a56ba4d825",
+    "8081101a886612dd",
+    "c4188c5facb7b174",
+    "9a2241a56ba4d825",
+    "4a6b1dc2e541757d",
+    "4a6b1dc2e541757d",
+    "c4188c5facb7b174"
+   ],
+   "chunks": [
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\nFA2 Interpretation: Sheetflood-Dominated Ephemeral Fluvial.— FA2 consists of ubiquitous planar-stratified a"
+    },
+    {
+     "file_path": "Coronel et al._2020_Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions Jurassic Tordill.pdf",
+     "content": "[Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions: Jurassic Tordillo Formatio]\n> Coronel et al. 2020.\n\nSedimentology (2020)\n\n## ABSTRACT\n\nIn terminal fluvial-fan systems, characteristic "
+    },
+    {
+     "file_path": "Zellman et al._2020_TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS O.pdf",
+     "content": "[TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS OF THE PALE]\nThe combination of heterolithic channels (FA 2) and isolated channels (FA 3) in the same stratigraphic inte"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\nEphemeral fluvial deposits throughout the study area thin over paleotopographic highs and thicken into the "
+    },
+    {
+     "file_path": "Coronel et al._2020_Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions Jurassic Tordill.pdf",
+     "content": "[Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions: Jurassic Tordillo Formatio]\nRegardless of differences in terminology inherent to each of the different facies models proposed for termi"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\nSheetflood-dominated ephemeral fluvial strata consist mostly of medium- to coarse-grained, planar-stratifie"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\nFIG. 3.—Regional correlation of interstratified ephemeral and braided fluvial units (see Figures 1 and 2) i"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nThe river-dominated deltaic deposits include terminal distributary channels with subaqueous erosion (F2.1; Figs. 7B,"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\n> Lowe and Arnott 2016.\n\n## INTRODUCTION\n\nPerennial fluvial systems are those in which discharge is semiper"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\nStratal units in braided fluvial (FA1) deposits are 1.3–7 m thick and can be correlated over distances of 5"
+    },
+    {
+     "file_path": "Zellman et al._2020_TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS O.pdf",
+     "content": "[TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS OF THE PALE]\n## Facies Association 3 (FA 3): Lenticular Channel Lithosomes\n\nThese lithosomes are isolated and lenticular"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\n| Facies Association | Component Lithofacies and Subfacies and Their Proportions* | Grain Size (a) Average,"
+    },
+    {
+     "file_path": "Zellman et al._2020_TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS O.pdf",
+     "content": "[TESTING HYPOTHESES ON SIGNATURES OF PRECIPITATION VARIABILITY IN THE RIVER AND FLOODPLAIN DEPOSITS OF THE PALE]\nFA 3 is also similar to the alluvial deposits with intermediate-dischargevariance of Fielding et al. (2018)"
+    },
+    {
+     "file_path": "Heldreich et al._2017_Challenges in characterizing subsurface paralic reservoir geometries a detailed case study of the M.pdf",
+     "content": "[Challenges in characterizing subsurface paralic reservoir geometries: a detailed case study of the Mungaroo Fo]\n## FA 6: distributary mouth bars/distal mouth bars\n\nDescription. FA 6 is dominated by interbedded, very-fin"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\n2D current-ripple and upper-plane-bed strata are the remnants of watertransported sediment deposited under "
+    },
+    {
+     "file_path": "Coronel et al._2020_Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions Jurassic Tordill.pdf",
+     "content": "[Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions: Jurassic Tordillo Formatio]\nThe hierarchy and internal architecture of the components of terminal lobes has been widely studied for the"
+    },
+    {
+     "file_path": "Coronel et al._2020_Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions Jurassic Tordill.pdf",
+     "content": "[Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions: Jurassic Tordillo Formatio]\nInterpretation. The sandy lobes are interpreted as the preserved deposits of fluvial terminal lobes in the "
+    },
+    {
+     "file_path": "Heldreich et al._2017_Challenges in characterizing subsurface paralic reservoir geometries a detailed case study of the M.pdf",
+     "content": "[Challenges in characterizing subsurface paralic reservoir geometries: a detailed case study of the Mungaroo Fo]\nInterpretation. The thinner (up to 10 m thick) sandstone bodies of FA 2 are interpreted to represent erosio"
+    }
+   ]
+  },
+  {
+   "id": "Q10",
+   "q": "Willwood 组岁差尺度旋回的沉积记录",
+   "expect": [
+    "b8bf18a57cbb7944"
+   ],
+   "rank": 2,
+   "retrieved": [
+    "1c8fcf9667b0406c",
+    "b8bf18a57cbb7944",
+    "bbf6637069f551a9",
+    "b8bf18a57cbb7944",
+    "b097f688f6680d85",
+    "b8bf18a57cbb7944",
+    "ff9c50b0967d127a",
+    "b8bf18a57cbb7944",
+    "b097f688f6680d85",
+    "5f14822fcef0c7dc",
+    "e87fbc8542990042",
+    "4949efb978812ba0",
+    "b097f688f6680d85",
+    "b8bf18a57cbb7944",
+    "5f14822fcef0c7dc",
+    "5f14822fcef0c7dc",
+    "b8bf18a57cbb7944"
+   ],
+   "chunks": [
+    {
+     "file_path": "Amorosi_2023_Late Quaternary sedimentary record of estuarine.pdf",
+     "content": "[Late Quaternary sedimentary record of estuarine incised-valley filling and interfluve flooding: The Manfredoni]\n| Lab code | Sample name and depth (m) | Material | conventional 14C age (year BP) | d13C (‰) | calibrated "
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\n| McCullough Peaks stratigraphic sections |   | Thickness/ separation (m) | Duration (Myr) | Accumulation ra"
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\n| System | Series | Stratigraphy |   |   | Age (Ma) | Thickness (m) | Lithology | Sedimentary Environment | Main Source Rocks | Reser"
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\nPalaeogene Bighorn Basin had a summer monsoonal climate in which moist air was pushed north and west from th"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\nCastelltort, S., and J. Van Den Driessche, 2003, How plausible are high-frequency sediment supply-driven cycles in the stratigraphic record?: Sedimentary Geology, v. 157, n"
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\nA third sedimentation accumulation rate is derived from the carbon isotope excursions of the ETM2 and H2 hyp"
+    },
+    {
+     "file_path": "Fielding_2016_Sedimentological evidence for rotation of the.pdf",
+     "content": "[Sedimentological evidence for rotation of the Early Permian Nambucca block (eastern Australia)]\nFielding, C.R., Bann, K.L., MacEachern, J.A., Tye, S.C., and Jones, B.G., 2006, Cyclicity in the nearshore marine to coasta"
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\nMost sediment in the Willwood Formation was deposited on the floodplains of meandering river systems under w"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n| Facies Association | Log signal | Description | Interpretation |\n| --- | --- | --- | --- |\n| Delta Distributary channel deposits (interbedded with interdistributary bay d"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nFigure 3. Geologic time scale including the global polarity time scale (GPTS) and chrons (Gradstein et al.,"
+    },
+    {
+     "file_path": "MacNaughton et al._2019_Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA.pdf",
+     "content": "[Cambrian wave-dominated tidal-flat deposits, central Wisconsin, USA]\nFig. 2. Regional and local Elk Mound Group palaeocurrent data. Top and right side of diagram provide regional context for Blackberry Hill analyses (le"
+    },
+    {
+     "file_path": "Wang_2018_Fluvial fan.pdf",
+     "content": "[Fluvial fan]\nMorgan, C.D., 2003, Geologic guide and road logs of the willow creek, indian, soldier creek, nine mile, gate, and desolation canyons, uinta basin, utah (OFR-407).\n\nMorgan, C.D., and Bereskin, S.R., 2003, Ch"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n## Process Variation Seen within Transgressive–Regressive Cycles\n\nThirty-seven high-frequency sequences in the Wilcox Group are documented in this study (Figure 3). This is"
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\nThe thick, laterally extensive heterolithic intervals, on the other hand, are attributed to regional avulsio"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nOur data set sheds light on the fidelity of the stratigraphic record and also provides temporal context for"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\n| Sample number | Sample name | Latitude (°N) | Longitude (°W) | Total n | n used in MDA weighted average |"
+    },
+    {
+     "file_path": "Abels et al._2013_Precession‐scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyom.pdf",
+     "content": "[Precession-scale cyclicity in the fluvial lower Eocene Willwood Formation of the Bighorn Basin, Wyoming (USA)]\n> Abels et al. 2013.\n\n## ABSTRACT\n\nLittle is known about controls on river avulsion at geological time scale"
+    }
+   ]
+  },
+  {
+   "id": "Q11",
+   "q": "Neslen 组潮汐影响河流沉积的沉积控制因素",
+   "expect": [
+    "966b8a0990ac547d",
+    "ad51601db2201fc2",
+    "1ee6e3549acdce4e"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "ad51601db2201fc2",
+    "8d95f1c91fc9b58a",
+    "ad51601db2201fc2",
+    "c2c4cf7cb31fd143",
+    "ad51601db2201fc2",
+    "674f951460b6d601",
+    "1ee6e3549acdce4e",
+    "db141f629d2c19cb",
+    "ad51601db2201fc2",
+    "db141f629d2c19cb",
+    "ad51601db2201fc2",
+    "966b8a0990ac547d",
+    "ad51601db2201fc2",
+    "1ee6e3549acdce4e",
+    "ad51601db2201fc2",
+    "db141f629d2c19cb",
+    "ad51601db2201fc2"
+   ],
+   "chunks": [
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\nThe pattern of stacking of channel bodies on delta plains is controlled by extrinsic and intrinsic factors, in a similar mann"
+    },
+    {
+     "file_path": "Shan et al._2021_Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge varianc.pdf",
+     "content": "[Sedimentology of the modern seasonal lower Ganges River with low inter-annual peak discharge variance, Banglad]\n## 1 Introduction\n\nClimate plays a dominant role in the control of fluvial successions (Fielding et al., 20"
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\n> Shiers 2014.\n\n## abstract\n\nThe stratigraphic architecture of marginal marine successions records the interplay of autogenic"
+    },
+    {
+     "file_path": "Wang and Plink-Bjorklund_2020_Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Format.pdf",
+     "content": "[Variable-discharge-river macroforms in the Sunnyside Delta Interval of the Eocene Green River Formation, Uinta]\nDuller, R.A., Mountney, N.P., Russell, A.J. and Cassidy, N.C. (2008) Architectural analysis of a volcanicla"
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\nGiven that the depositional environment was proximal to the shoreline of the Western Interior Seaway, which is known to have "
+    },
+    {
+     "file_path": "Lang and Winsemann_2013_Lateral and vertical facies relationships of bedforms deposited by aggrading supercritical flows Fr.pdf",
+     "content": "[Lateral and vertical facies relationships of bedforms deposited by aggrading supercritical flows: From cyclic ]\n## 2. Deposition by supercritical flows\n\nSupercritical to transcritical flows and hydraulic jumps produce a"
+    },
+    {
+     "file_path": "Shiers et al._2017_Response of A Coal-Bearing Coastal-Plain Succession To Marine Transgression Campanian Neslen Format.pdf",
+     "content": "[RESPONSE OF A COAL-BEARING COASTAL-PLAIN SUCCESSION TO MARINE TRANSGRESSION:CAMPANIAN NESLEN FORMATION, UTAH, ]\nFIG. 1.—A) Conceptual model of a hypothetical river-dominated coastline subject to the action of varying pr"
+    },
+    {
+     "file_path": "Soutter et al._2021_The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological.pdf",
+     "content": "[The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological Implicatio]\nThe sediment composition, by weight-percent, was 65% quartz sand (2.65 g/cm3; 161 μm), 17.5% silica glass s"
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\nAn overall regional eastward palaeocurrent trend for Cretaceous successions ofthe margin ofthe Western Interior Seaway has be"
+    },
+    {
+     "file_path": "Soutter et al._2021_The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological.pdf",
+     "content": "[The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological Implicatio]\n> Soutter et al. 2021. DOI: 10.3389/feart\n\n\\*Correspondence: Euan L. Soutter euan.soutter@manchester.ac.uk "
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\n## 2. Geological setting\n\nThe Neslen Formation crops out along the Book Cliffs ofeastern Utah as part of the extensively stud"
+    },
+    {
+     "file_path": "Kirschbaum and Hettinger_2004_Facies analysis and sequence stratigraphic framework of Upper Campanian strata (Neslen and Mount Gar.pdf",
+     "content": "[Facies Analysis and Sequence Stratigraphic Framework of Upper Campanian Strata (Neslen and Mount Garfield Form]\nFigure 25. Exposure of tidal deposits of upper sandstone of the Cozzette Member of the Mount Garfield Forma"
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\n| Depositional zones | Relative proportions of architectural elements (%) |   |   |   |   |   |   |   |   |   |\n| --- | --- |"
+    },
+    {
+     "file_path": "Shiers et al._2017_Response of A Coal-Bearing Coastal-Plain Succession To Marine Transgression Campanian Neslen Format.pdf",
+     "content": "[RESPONSE OF A COAL-BEARING COASTAL-PLAIN SUCCESSION TO MARINE TRANSGRESSION:CAMPANIAN NESLEN FORMATION, UTAH, ]\nsection (Figs. 5, 8) is indicative of an environment that was subject to brackish-water influence (Bromley "
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\n## 5. The stratigraphic succession and depositional environment\n\nThe lithostratigraphy of the Neslen Formation has been subdi"
+    },
+    {
+     "file_path": "Soutter et al._2021_The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological.pdf",
+     "content": "[The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological Implicatio]\nTurbidity current run-up is also evident where the downstream lateral fringe of the obliquely-confined depo"
+    },
+    {
+     "file_path": "Shiers_2014_Depositional controls on tidally influenced.pdf",
+     "content": "[Depositional controls on tidally influenced fluvial successions, Neslen Formation, Utah, USA]\nThe overlying BBSB represents a response to a rise in relative sea level, which resulted in the accumulation oftide influence"
+    }
+   ]
+  },
+  {
+   "id": "Q12",
+   "q": "陆坡水道体系的下切、绕行与沉积物充填时序",
+   "expect": [
+    "5f14822fcef0c7dc"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "5f14822fcef0c7dc",
+    "ee0b775f3ba19ab6",
+    "b097f688f6680d85",
+    "4a6b1dc2e541757d",
+    "b097f688f6680d85",
+    "5f14822fcef0c7dc",
+    "ee0b775f3ba19ab6",
+    "5f14822fcef0c7dc",
+    "9a2241a56ba4d825",
+    "b097f688f6680d85",
+    "c4188c5facb7b174",
+    "bbf6637069f551a9",
+    "b097f688f6680d85",
+    "ee0b775f3ba19ab6",
+    "db141f629d2c19cb",
+    "5f14822fcef0c7dc",
+    "8993883851c418ad"
+   ],
+   "chunks": [
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nSubmarine channels have multiphase evolutionary histories that include periods of erosion, sediment bypass,"
+    },
+    {
+     "file_path": "Lang et al._2017_Erosion and deposition by supercritical density flows during channel avulsion and backfilling Field.pdf",
+     "content": "[Erosion and deposition by supercritical density flows during channel avulsion and backfilling: Field examples ]\n1971; Mutti and Normark, 1987; Wynn et al., 2002a). Experiments demonstrated that a hydraulic jump, formed "
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n1. Shorelines stayed mainly below the paleo–shelf edge during lowstand drawdown periods in the Gulf of Mexico with landward transiting of the delivery system mainly during "
+    },
+    {
+     "file_path": "Coronel et al._2020_Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions Jurassic Tordill.pdf",
+     "content": "[Anatomy and facies distribution of terminal lobes in ephemeral fluvial successions: Jurassic Tordillo Formatio]\nSandstones with structures associated with deposition from upper flow regime conditions (B) comprise medium"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n## Process Variation Seen within Transgressive–Regressive Cycles\n\nThirty-seven high-frequency sequences in the Wilcox Group are documented in this study (Figure 3). This is"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nFigure 5. (A) Packages of interbedded sandstone and siltstone with broad upslope-inclined stratification wi"
+    },
+    {
+     "file_path": "Lang et al._2017_Erosion and deposition by supercritical density flows during channel avulsion and backfilling Field.pdf",
+     "content": "[Erosion and deposition by supercritical density flows during channel avulsion and backfilling: Field examples ]\n## 5.1.2. Interpretation\n\nThe large-scale amalgamated scour-fill complexes are interpreted as deposits ofma"
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nOur data set sheds light on the fidelity of the stratigraphic record and also provides temporal context for"
+    },
+    {
+     "file_path": "Lowe and Arnott_2016_COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAM.pdf",
+     "content": "[COMPOSITION AND ARCHITECTURE OF BRAIDED AND SHEETFLOOD-DOMINATED EPHEMERAL FLUVIAL STRATA IN THE CAMBRIAN–ORDO]\n2D current-ripple and upper-plane-bed strata are the remnants of watertransported sediment deposited under "
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\n## Individual Regressive–Transgressive Cycles\n\nThe Wilcox high-frequency sequences average 32 m (105 ft) in thickness but reach up to 94 m (308 ft) thick in places (Figures"
+    },
+    {
+     "file_path": "Heldreich et al._2017_Challenges in characterizing subsurface paralic reservoir geometries a detailed case study of the M.pdf",
+     "content": "[Challenges in characterizing subsurface paralic reservoir geometries: a detailed case study of the Mungaroo Fo]\nAutocyclic processes, such as delta-lobe switching, were observed by Kosters & Suter (1993) and Kulp et al."
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\n| System | Series | Stratigraphy |   |   | Age (Ma) | Thickness (m) | Lithology | Sedimentary Environment | Main Source Rocks | Reser"
+    },
+    {
+     "file_path": "Zhang et al._2016_Greenhouse shoreline migration Wilcox deltas.pdf",
+     "content": "[Greenhouse shoreline migration: Wilcox deltas]\nItalicized intervals are outer shelf to slope deposits\nAbbreviations: R = regressive half-cycle; T = transgressive half-cycle.\n\n## Fourth-Order Sequence Stratigraphic Frame"
+    },
+    {
+     "file_path": "Lang et al._2017_Erosion and deposition by supercritical density flows during channel avulsion and backfilling Field.pdf",
+     "content": "[Erosion and deposition by supercritical density flows during channel avulsion and backfilling: Field examples ]\nThe observed large-scale scours are interpreted as formed by hydraulic jumps related to cyclic steps, which"
+    },
+    {
+     "file_path": "Soutter et al._2021_The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological.pdf",
+     "content": "[The Influence of Confining Topography Orientation on Experimental Turbidity Currents and Geological Implicatio]\n## Upstream Hydraulic Jumps\n\nUpstream jumps are forced by sudden flow deceleration and thickening upstream "
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\n> Englert et al. 2020. DOI: 10.1130/GES02091.1\n\nGEOSPHERE\n\nGEOSPHERE, v. 16, no. 1\n\n10 figures; 1 table; 1 "
+    },
+    {
+     "file_path": "Di Celma et al._2020_Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of.pdf",
+     "content": "[Backset lamination produced by supercritical backwash flows at the beachface-shoreface transition of a storm-d]\nlies immediately seaward of, FA1 and is therefore interpreted to be the result of deposition in a proximal "
+    }
+   ]
+  },
+  {
+   "id": "Q13",
+   "q": "Kudat 组 Tajau 砂岩的深水成因",
+   "expect": [
+    "cfaff99925271a43"
+   ],
+   "rank": 1,
+   "retrieved": [
+    "cfaff99925271a43",
+    "bbf6637069f551a9",
+    "cfaff99925271a43",
+    "bbf6637069f551a9",
+    "cfaff99925271a43",
+    "bbf6637069f551a9",
+    "cfaff99925271a43",
+    "5f14822fcef0c7dc",
+    "cfaff99925271a43",
+    "ff9c50b0967d127a",
+    "cfaff99925271a43",
+    "1ba490e116b8e001",
+    "cfaff99925271a43",
+    "bbf6637069f551a9",
+    "cfaff99925271a43",
+    "2cc0079c07c89784",
+    "bbf6637069f551a9"
+   ],
+   "chunks": [
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n## CONCLUSION\n\nA detailed facies analysis of the Oligocene Tajau Sandstone Member, Kudat Formation in Kudat"
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\nInterpretation—Type A beds are interpreted as the products of high-to-moderate–strength cohesive debris flow deposition (Lowe, 1982; "
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n> Mansor et al. 2021.\n\n## ABSTRACT\n\nThere have been many disagreements regarding the depositional environme"
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\n## Implications on Reservoir Qualities\n\nAs a result of the scale and distribution pattern of gravity-flow deposits caused by differen"
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n## DISCUSSION\n\nThe majority of the facies identified in the Tajau Sandstone Member display characteristics "
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\nShanmugam, G., 2013, New perspectives on deep-water sandstones: Implications: Petroleum Exploration and Development, v. 40, no. 3, p."
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\nThe presence of foraminifera such as Amphistegina, Cycloclypeus, and Operculina are indicative of an outer "
+    },
+    {
+     "file_path": "Englert et al._2020_The evolution of submarine slope-channel systems Timing of incision, bypass, and aggradation in Lat.pdf",
+     "content": "[The evolution of submarine slope-channel systems: Timing of incision, bypass, and aggradation in Late Cretaceo]\nSubmarine channels have multiphase evolutionary histories that include periods of erosion, sediment bypass,"
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n## GEOLOGICAL SETTING AND METHODS\n\nDue to the complex geological history of the Kudat Peninsula, several st"
+    },
+    {
+     "file_path": "Fielding_2016_Sedimentological evidence for rotation of the.pdf",
+     "content": "[Sedimentological evidence for rotation of the Early Permian Nambucca block (eastern Australia)]\n## Interpretation\n\nThe presence of trace fossils associated largely or exclusively with marine settings indicates that faci"
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n## FACIES 11 (F11): LAMINATED VERY FINE-GRAINED SANDSTONE OR SILTSTONE\n\nDescription: F11 is characterized b"
+    },
+    {
+     "file_path": "Birgenheier et al._2019_Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, US.pdf",
+     "content": "[Climate impact on fluvial-lake system evolution, Eocene Green River Formation, Uinta Basin, Utah, USA]\nRiver Formation at Nine Mile Canyon (e.g., Keighley et al., 2002; 2003; Schomacker et al., 2010) support a fluvial c"
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\n## FACIES 7 (F7): STRUCTURELESS FINE- TO MEDIUM-GRAINED SANDSTONE\n\nDescription: F7 is characterized by 0.3 "
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\nHamilton, P., G. Gaillot, K. Strom, J. Fedele, and D. Hoyal, 2017, Linking hydraulic properties in supercritical submarine distributa"
+    },
+    {
+     "file_path": "Mansor et al._2021_A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah.pdf",
+     "content": "[A Deep Marine Origin for the Tajau Sandstone Member of the Kudat Formation, Kudat Peninsula, Sabah: Evidence f]\nInterpretation: The bedforms of F4 are interpreted as antidunes, based on the undulating, symmetrical, sinu"
+    },
+    {
+     "file_path": "Englert et al._2021_Quantifying the three-dimensional stratigraphic expression of cyclic steps by integrating seafloor a.pdf",
+     "content": "[Quantifying the three-dimensional stratigraphic expression of cyclic steps by integrating seafloor and deep-wa]\nImproved ability to acquire high spatial and temporal resolution marine datasets (e.g. Khripounoff et al., "
+    },
+    {
+     "file_path": "Yang et al._2020_Gravity-flow deposits caused by different initiation processes in a deep-lake system.pdf",
+     "content": "[Gravity-flow deposits caused by different initiation processes in a deep-lake system]\n| System | Series | Stratigraphy |   |   | Age (Ma) | Thickness (m) | Lithology | Sedimentary Environment | Main Source Rocks | Reser"
+    }
+   ]
+  }
+ ]
+}

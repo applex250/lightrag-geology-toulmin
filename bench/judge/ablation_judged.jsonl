@@ -1,0 +1,240 @@
+{"qid": "S1-01", "variant": "A5_keywords", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "机制与构造描述较具体，但漏扇体末端泥质砾石、choke及反沙丘破碎等关键证据，覆盖不全"}
+{"qid": "S1-01", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": ""}
+{"qid": "S1-01", "variant": "A4_claims", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "滑道-池证据较具体，但扇体末端泥砾冲刷槽与choke机制缺失，引用不可核查"}
+{"qid": "S1-01", "variant": "A3_grounds", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "机制与床沙形态描述基本正确，但缺扇体末端泥质砾石冲刷槽关键证据，引用不具体。"}
+{"qid": "S1-01", "variant": "C4", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "机制与床沙形态解释较全，但缺扇体末端泥砾冲刷槽与顺位水深关键证据"}
+{"qid": "S1-01", "variant": "A1_rand", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但漏扇端泥砾冲刷槽及最大高程choke，引用不可核查"}
+{"qid": "S1-02", "variant": "A2_mismatch", "correctness": 3, "evidence": 4, "coverage": 4, "wrong_fact": true, "rationale": "关键术语有误：backset叠置写成backstepping，且漏再改造率与低堆积/致密底层机制。"}
+{"qid": "S1-02", "variant": "A3_grounds", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "尺度与几何证据具体，但漏39-74%再改造率及低堆积、致密底层机制"}
+{"qid": "S1-02", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "尺度与地点证据具体，但漏勺状几何、再改造率及低堆积致密底层机制，backset误作backstepping"}
+{"qid": "S1-03", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "核心区分颠倒：高密度浊流砂岩误作层理粒序，参考为块状/牵引相；证据缺层位文献。"}
+{"qid": "S1-02", "variant": "A5_keywords", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "将backset stacking误作backstepping，关键诊断特征错"}
+{"qid": "S1-03", "variant": "A1_rand", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但证据多不可核查，未准确对应块状/牵引地毯与混乱层理"}
+{"qid": "S1-03", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 4, "wrong_fact": false, "rationale": "两类沉积的构造与垂向叠置区分正确，但未提牵引地毯相，引用为占位符"}
+{"qid": "S1-02", "variant": "A4_claims", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "机制与尺度大体正确，但混淆背集叠置与后退式叠加，且漏再改造比例。"}
+{"qid": "S1-04", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "前两案例方向基本正确且证据较具体，但Green River遗漏深湖泥岩/蒸发岩关键证据，第三案例未完整展开，覆盖不足。"}
+{"qid": "S1-04", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "Green River缺失加积—退积叠置与深湖泥岩蒸发岩，还称材料未描述；Balta漏前陆盆地末期。"}
+{"qid": "S1-02", "variant": "A1_rand", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "古地层几何误作退积叠置，漏勺状/背集叠置及致密底层机制"}
+{"qid": "S1-03", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 4, "wrong_fact": false, "rationale": "核心区分方向正确，但引用的东营凹陷相代号与植物碎屑机制不见于给定材料，且遗漏牵引地毯相"}
+{"qid": "S1-03", "variant": "A5_keywords", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "区分框架完整，构造证据较具体，但高密度牵引相与滑坡-碎屑流成因链说明不足"}
+{"qid": "S1-04", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "Portneuf案例准确具体，但Green River组未答R区段加积转退积与蒸发岩证据，核心要求遗漏"}
+{"qid": "S1-04", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "Green River案例机制与参考相反，漏R区段低供给退积；另两案例基本正确但覆盖不全。"}
+{"qid": "S1-04", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "Balta组地点错误，Green River漏R区段退积，仅Portneuf较准"}
+{"qid": "S1-05", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "覆盖确认、排除与机制，但漏DU6和SL关键判别，证据具体未及核心层序"}
+{"qid": "S1-05", "variant": "C4", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但遗漏DU6波长5-10米、SL层序排除等关键证据，排除与机制论证不足"}
+{"qid": "S1-05", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "未提DU6/SL关键层序及5–10米波状层理，证据偏移，漏水跃壅塞等机制"}
+{"qid": "S1-03", "variant": "A3_grounds", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，构造名称较具体，但缺牵引地毯相和明确垂向叠置序列，引用不可核查"}
+{"qid": "S1-04", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "Balta漏晚中新世前陆盆地背景，砂质比例增加证据误置于Green River组"}
+{"qid": "S1-06", "variant": "C4", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "轴部快边缘慢正确，但漏大洪水横向扩展与密度流再改造，证据部分具体"}
+{"qid": "S1-05", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但缺DU6/SL关键证据与水跃壅塞细节，排除项偏弱"}
+{"qid": "S1-06", "variant": "A4_claims", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "核心流速分布正确，但分选机制与密度流再改造证据不足，覆盖不完整。"}
+{"qid": "S1-06", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "核心流速分布正确，但边缘高能说法与减速矛盾，漏分选、密度流再改造和浪基面证据"}
+{"qid": "S1-05", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "覆盖确认/排除/机制，但漏DU6与SL关键证据，水跃机制表述有误"}
+{"qid": "S1-05", "variant": "A5_keywords", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但遗漏DU6与SL关键证据及水跃壅塞机制，证据不可核查"}
+{"qid": "S1-06", "variant": "A1_rand", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "流速中心快边缘慢正确且证据较具体，但未扣缺乏凹入构造前提，遗漏横向扩展分选与密度流再改造。"}
+{"qid": "S1-07", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "证据具体、坡度作用到位，但漏软沉积变形构造，覆盖略欠完整"}
+{"qid": "S1-06", "variant": "A5_keywords", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "中心快边缘慢正确，但漏横向扩展分选与密度流再改造，证据偏内部图谱。"}
+{"qid": "S1-07", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 4, "wrong_fact": true, "rationale": "覆盖较全且证据具体，但将HCS误作水平层理，存在明确事实错误。"}
+{"qid": "S1-07", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 4, "wrong_fact": true, "rationale": "HCS误作水平层理，漏软沉积变形；其余较具体但证据多为图谱实体"}
+{"qid": "S1-07", "variant": "A1_rand", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": true, "rationale": "总体正确且证据较具体，但爬升波痕误作平面构造，漏软沉积变形。"}
+{"qid": "S1-07", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 4, "wrong_fact": true, "rationale": "方向正确且多环境覆盖，但将HCS误作水平层理属明确事实错误，证据多为图谱引用不够具体。"}
+{"qid": "S1-06", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "主轴快边缘慢正确，但进积期误作transgression，且漏横向扩展分选与密度流再改造。"}
+{"qid": "S1-08", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但遗漏干裂、块状交错层理及Climactichnites等关键证据，部分论证不够贴切。"}
+{"qid": "S1-08", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "遗漏干裂与低容纳空间反复侵蚀证据，且误将低容纳空间与高A/S比并列"}
+{"qid": "S1-08", "variant": "A4_claims", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向基本正确，但遗漏干裂、双壳类Climactichnites等关键证据，低容纳空间解释不完整。"}
+{"qid": "S2-01", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "仅海啸回水说正确；第二说误作重力流/碎屑流，未提超临界密度流及水跃证据"}
+{"qid": "S1-07", "variant": "A4_claims", "correctness": 2, "evidence": 4, "coverage": 4, "wrong_fact": true, "rationale": "将HCS误作水平交错层理，且未提软沉积物变形，但多环境与坡度覆盖较好。"}
+{"qid": "S1-08", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "漏干裂与Climactichnites关键证据，低容纳空间误判为迁移受限，与反复冲刷矛盾"}
+{"qid": "S1-08", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "缺干裂、双壳类及反复侵蚀核心证据，引用编号不可核查，仅部分覆盖。"}
+{"qid": "S2-01", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "海啸回流部分正确，但第二种误作重力流/碎屑流，漏超临界流与反沙丘证据"}
+{"qid": "S2-01", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "第二种解释误作重力流/碎屑流，漏超临界流及水跃构造证据"}
+{"qid": "S2-01", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "第一种正确，但第二种误作重力流/碎屑流，漏超临界密度流与相关构造证据"}
+{"qid": "S2-01", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "第二种解释误为重力流/碎屑流，漏掉超临界密度流及其反沙丘/水跃证据。"}
+{"qid": "S2-01", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "第二种解释误作重力流/碎屑流，未提超临界密度流及反沙丘证据"}
+{"qid": "S2-02", "variant": "A2_mismatch", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "准确对应两种解释，分别给出沟槽化上斜坡分布与B/C/D叠置、剪切构造等具体证据"}
+{"qid": "S2-02", "variant": "A3_grounds", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "两种解释的核心依据均准确对应，含具体层位、构造、厚度与文献，覆盖完整。"}
+{"qid": "S2-02", "variant": "A4_claims", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "两种竞争解释的核心依据均准确、具体且覆盖完整，无事实错误。"}
+{"qid": "S2-02", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 5, "wrong_fact": false, "rationale": "两种解释及核心依据齐全，但部分证据超出给定材料且引文编码难核。"}
+{"qid": "S1-08", "variant": "A1_rand", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "遗漏干裂和Climactichnites等核心证据，低容纳机制表述偏离。"}
+{"qid": "S2-02", "variant": "A1_rand", "correctness": 4, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "两种解释均覆盖且证据具体，但第一观点核心依据略有偏移"}
+{"qid": "S2-03", "variant": "A4_claims", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "准确解释两种观点，证据含地点、颜色、形状及文献，覆盖全部要点"}
+{"qid": "S2-02", "variant": "A5_keywords", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "准确区分两种解释，分别给出空间分布与叠置/剪切构造证据，具体且覆盖完整。"}
+{"qid": "S2-03", "variant": "A3_grounds", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "覆盖两观点且有具体地点/砾石类型；但未覆盖砂岩砾石这一参考证据。"}
+{"qid": "S2-03", "variant": "C4", "correctness": 4, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "方向与证据充分，但高磨圆长距离主要归于圆形泥砾，与参考的砂岩砾石略有偏差。"}
+{"qid": "S2-03", "variant": "A2_mismatch", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "准确区分高磨圆长距离与棱角泥砾短距离快速溃决，证据具体，覆盖完整。"}
+{"qid": "S2-04", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "将层序任何部分归为浊流证据，与参考冲突，且漏关键形态证据"}
+{"qid": "S2-03", "variant": "A5_keywords", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "长短距离观点均有述及，但漏‘快速溃决’机制，证据缺文献作者且偏局部。"}
+{"qid": "S2-04", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 4, "wrong_fact": false, "rationale": "核心解释与依据正确，但文献出处及部分砾石形态证据不可核查，覆盖略有遗漏"}
+{"qid": "S2-04", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "分选/离散层位正确，但锯齿、渐细及不同大小归因与参考相反。"}
+{"qid": "S2-05", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "高密度流部分基本正确，但第二部分误作黏性碎屑流，缺非黏性及颗粒流关键证据。"}
+{"qid": "S2-04", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "混淆整体固结归属，漏高密度浊流离散层位和分选差证据"}
+{"qid": "S2-03", "variant": "A1_rand", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但漏砂岩砾石与磨蚀有限机制，争议说明不足，证据限于单一研究"}
+{"qid": "S2-04", "variant": "C4", "correctness": 4, "evidence": 5, "coverage": 4, "wrong_fact": false, "rationale": "两种解释及砾石形态、分选等证据具体到位；但漏“层序任何部位”，个别表述略混乱"}
+{"qid": "S2-04", "variant": "A4_claims", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "两解释及分选差、离散层位、砾石形态均覆盖，但漏层序部位和锯齿状/变细证据，部分证据超出给定材料。"}
+{"qid": "S2-05", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "关键证据缺失，且将颗粒流证据说成分选差，与参考冲突。"}
+{"qid": "S2-05", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "高密度流证据基本正确，但第二部分误用黏性碎屑流且遗漏非黏性碎屑流与颗粒流关键证据"}
+{"qid": "S2-05", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "将cohesive误作非黏性，并漏掉黏土极少、良好分选与缺乏粒序等关键证据"}
+{"qid": "S2-06", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "主要趋势与海侵证据充分，但第二类解释及河道/潮汐证据缺失，且结尾截断。"}
+{"qid": "S2-05", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "缺离散层位泥屑、黏土极少、良好分选缺粒序等核心证据，且分选差与参考冲突"}
+{"qid": "S2-06", "variant": "A5_keywords", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "正确指出Neslen组在犹他州而非新州，但将Mungaroo组混入且部分归因与参考要点不符。"}
+{"qid": "S2-06", "variant": "A3_grounds", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "趋势与两观点正确且证据具体，但漏河道/潮汐反映容纳空间生成率降低的关键依据。"}
+{"qid": "S2-05", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "高密度流证据正确；漏非黏性少黏土与颗粒流分选好、无粒序证据，夹杂黏性碎屑流。"}
+{"qid": "S2-06", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "地理纠正但漏BBSB 18km和河道潮汐证据，且“向上变粗为海侵典型”有误"}
+{"qid": "S2-07", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "未明确归为跌水-深潭，遗漏关键实验证据且证据错位。"}
+{"qid": "S2-07", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "结论未明确更接近跌水-深潭，且将Slootman的波破碎序列误归Spinewine实验。"}
+{"qid": "S2-06", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "主线正确，但漏BBSB横向18km及河道尺寸证据，引文略杂"}
+{"qid": "S2-07", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "未明确归属跌水-深潭，关键证据偏离参考答案的Spinewine实验"}
+{"qid": "S2-07", "variant": "C4", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "核心归属未明确，关键证据错配为池体充排，漏Slootman与Spinewine"}
+{"qid": "S2-06", "variant": "A4_claims", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "趋势与海侵证据正确，但第二观点未用河道尺寸等关键证据且引用偏离"}
+{"qid": "S2-08", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "将强河道化当作分流河道依据，漏谷地充填的横向连续性与上下层结构。"}
+{"qid": "S2-07", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "未明确倾向跌水-深潭，误述Spinewine实验且漏关键作者证据"}
+{"qid": "S2-07", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "核心归属模糊，遗漏Slootman时间序列和Spinewine实验，关键证据偏离。"}
+{"qid": "S2-08", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "未按参考要点呈现两种竞争解释，否认同一单元争论且漏关键证据。"}
+{"qid": "S2-08", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "未命中两说核心证据，且将侧向迁移误作向下游加积。"}
+{"qid": "S2-08", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "将poorly channelized误作强河道化，漏复杂砂岩席状与横向连续性证据"}
+{"qid": "S2-08", "variant": "A4_claims", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "两种解释均有具体证据，但遗漏分流河道席状合并及潮汐横向连续性等关键依据。"}
+{"qid": "S2-08", "variant": "A5_keywords", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且证据具体，但遗漏参考关键证据并混入未给材料"}
+{"qid": "S3-01", "variant": "C4", "correctness": 5, "evidence": 5, "coverage": 4, "wrong_fact": false, "rationale": "特征与案例具体，符合要点；但证据强度比较未完整展开。"}
+{"qid": "S3-01", "variant": "A3_grounds", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且列多种构造，但漏分选性与正常粒序证据，案例单一且引用多不可核"}
+{"qid": "S3-01", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "主要构造与案例较全，但漏正常粒序组合且独立证据段未完成"}
+{"qid": "S3-01", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "方向正确但漏底部牵引/碟状构造，且将normally graded误作正常分选"}
+{"qid": "S3-02", "variant": "A1_rand", "correctness": 2, "evidence": 1, "coverage": 1, "wrong_fact": false, "rationale": "未涉及Heldreich与Birgenheier的具体结论，仅泛引无关文献，未回答问题核心"}
+{"qid": "S3-01", "variant": "A5_keywords", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且证据具体，但核心组合覆盖不全，案例与要点有偏移"}
+{"qid": "S3-02", "variant": "A4_claims", "correctness": 1, "evidence": 2, "coverage": 1, "wrong_fact": true, "rationale": "误称材料未含两篇文献，且未给出R区、Phase 4/5等关键证据"}
+{"qid": "S3-01", "variant": "A4_claims", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且列多种构造，但未突出关键组合与独立证据强弱，部分偏超临界流。"}
+{"qid": "S3-02", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 1, "wrong_fact": true, "rationale": "核心文献结论缺失且误称材料未含两项研究，仅给通用原则，漏关键判据。"}
+{"qid": "S3-02", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 1, "wrong_fact": true, "rationale": "核心文献结论缺失且误称材料未含，覆盖严重不足。"}
+{"qid": "S3-03", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "主体正确且证据具体，但漏扇体近端组合，动力学归属句被截断未完整点明。"}
+{"qid": "S3-02", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "将N:G直接判为容纳空间主导、称物源供给驱动海平面，且漏Phase3/4关键证据。"}
+{"qid": "S3-03", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "动力学归属误判为cyclic steps，参考为chute-and-pool，且冲刷恢复时序不全。"}
+{"qid": "S3-02", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "将N:G泥岩段判为容纳空间主导，与无法单独区分冲突，且漏Phase 3/4/5证据"}
+{"qid": "S3-04", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确且给出迁移数值，但漏Chakraborty形态推断案例、75%保存率及排除法证据，覆盖不足。"}
+{"qid": "S3-03", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "第一部分方向正确但第二问时序与归属未答，证据多为内部编号。"}
+{"qid": "S3-03", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 4, "wrong_fact": true, "rationale": "将低角度凹/凸向上层理归为cyclic steps，与参考冲突；但主归属和时序正确"}
+{"qid": "S3-04", "variant": "A1_rand", "correctness": 1, "evidence": 1, "coverage": 1, "wrong_fact": true, "rationale": "答非所问，未覆盖Englert与Chakraborty案例，且含无依据地点和数值"}
+{"qid": "S3-03", "variant": "A5_keywords", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "沉积特征与混淆对象证据较具体，但未明确回答时序机制更接近chute-and-pool，且结尾截断。"}
+{"qid": "S3-03", "variant": "A4_claims", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "将F1.1"}
+{"qid": "S3-04", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "漏Chakraborty案例，Englert被误加古岩层定量证据，多不可核查"}
+{"qid": "S3-04", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确且有数值，但漏Chakraborty案例及保存率、浊流排除证据，未标明关键作者"}
+{"qid": "S3-05", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "证据类型颠倒：Green River与Balta误判，漏关键化石与相变"}
+{"qid": "S3-05", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "Neslen部分正确，但错误否定Green River直接证据、误读Balta微体化石，并否认地震假设。"}
+{"qid": "S3-04", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确，但漏Chakraborty案例及关键定量证据，覆盖不足。"}
+{"qid": "S3-04", "variant": "A5_keywords", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确，但漏掉Kosi巨扇关键案例及75%侵蚀、迁移距离角度、浊流排除法等核心证据。"}
+{"qid": "S3-05", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "Balta证据误判为材料不足，Green River漏Phase 3相变，Neslen漏MFS且证据有偏"}
+{"qid": "S3-06", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "未覆盖关键结论，且Fielding年份误作2006，属事实错误"}
+{"qid": "S3-06", "variant": "C4", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向分两类正确，但未提RMS与煤系负相关等关键结论，间接证据对象偏离，漏项多。"}
+{"qid": "S3-05", "variant": "A2_mismatch", "correctness": 1, "evidence": 2, "coverage": 4, "wrong_fact": true, "rationale": "核心结论与参考相反：误判Balta缺乏古生物证据、Green River非直接证据。"}
+{"qid": "S3-05", "variant": "A5_keywords", "correctness": 1, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "误判Balta无微体化石、地震假设未被使用，且漏Neslen层序与Green River Phase 3关键证据"}
+{"qid": "S3-05", "variant": "A4_claims", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "Balta误判无微体化石证据，Green River漏相变，Ophiomorpha误作牡蛎"}
+{"qid": "S3-06", "variant": "A3_grounds", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但遗漏RMS属性、厚度负相关、远端泛滥平原及大陆坡等关键结论，证据多偏离参考"}
+{"qid": "S3-06", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "答案虽分两类，但未命中RMS属性、河道边缘、负相关、远端泛滥平原及海陆过渡带等核心结论，证据偏题。"}
+{"qid": "S3-06", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 1, "wrong_fact": false, "rationale": "未覆盖参考要点具体结论，多数证据与砂岩地层问题无关"}
+{"qid": "S3-06", "variant": "A5_keywords", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "遗漏RMS岩性区分、煤系负相关、远端泛滥平原与海陆过渡带等核心项，证据多不对应"}
+{"qid": "S3-07", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且列有层位与文献，但关键终端叶证据缺失、部分表述笼统"}
+{"qid": "S3-07", "variant": "A3_grounds", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "垂向叠置描述基本正确，但下段岩性自相矛盾，且遗漏砂质叶增厚与河道证据"}
+{"qid": "S3-07", "variant": "A2_mismatch", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "遗漏终端叶砂质叶变化与顶部河道证据，部分证据无依据"}
+{"qid": "S3-07", "variant": "A1_rand", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但漏临时性河流终端叶的关键前积证据，且含未核实内容。"}
+{"qid": "S3-07", "variant": "A4_claims", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且有具体单元地点，但漏终端叶砂质叶与顶部河道证据，部分推断偏海侵。"}
+{"qid": "S3-08", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 4, "wrong_fact": false, "rationale": "古水流东南、丘状层理和反弹层均提及；但将阶段答成超临界流，未突出稀释性湍流上部，且引证多超出材料。"}
+{"qid": "S3-08", "variant": "A1_rand", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "阶段误作湍流摩擦流，漏丘状构造、密度界面与侧向反射推断。"}
+{"qid": "S3-08", "variant": "A3_grounds", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "流体阶段误作湍流摩擦流，且漏丘状构造与反弹层密度界面，证据较具体"}
+{"qid": "S3-07", "variant": "A5_keywords", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "遗漏终端叶粒度厚度变化和顶部河道证据，下部相带描述有偏差"}
+{"qid": "S4-01", "variant": "A1_rand", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "漏扇上体与临时洪流实例，未提泥砾判别，机制部分偏离参考要点"}
+{"qid": "S4-01", "variant": "C4", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "扇上体机制误为超临界流直接侵蚀，泥砾证据解释与材料冲突，且漏临时性洪流。"}
+{"qid": "S3-08", "variant": "C4", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "误称对称双凸巨沙波与脉动逆流，未列推断结论，漏稀释湍流阶段"}
+{"qid": "S3-08", "variant": "A2_mismatch", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "槽模西北向主流与原始自南主流矛盾，且漏丘状构造与反弹层密度界面。"}
+{"qid": "S4-01", "variant": "A5_keywords", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向合理但未覆盖扇上体阻塞、临时洪流和泥砾关键证据，证据多为材料编号、缺乏可核查细节。"}
+{"qid": "S4-01", "variant": "A4_claims", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "漏扇上体、临时洪流、泥砾与60-120米间距，且含测量误差等无关内容。"}
+{"qid": "S4-01", "variant": "A2_mismatch", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确，但漏扇上体阻塞、临时洪流和泥砾关键证据，证据多不在给定清单且缺数值"}
+{"qid": "S4-01", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但漏扇上体、临时洪流及60–120米间距，证据多为外部引用。"}
+{"qid": "S4-02", "variant": "C4", "correctness": 4, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确且有尺寸地点数值，但漏致密基底层与横向合并关键判别。"}
+{"qid": "S4-02", "variant": "A1_rand", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "漏致密基底层与横向合并判别，证据具体但覆盖不全"}
+{"qid": "S4-02", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "遗漏致密基底层与横向合并判别标准，关键条件不全"}
+{"qid": "S4-03", "variant": "C4", "correctness": 1, "evidence": 1, "coverage": 1, "wrong_fact": true, "rationale": "否认内部波干涉证据，与参考事实相反且未答具体条件"}
+{"qid": "S3-08", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "核心回流方向正确，但误称主浊流西北，漏丘状构造与反弹层密度界面。"}
+{"qid": "S4-03", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "未给出内部波与单向浊流干涉机制及盆地边缘侧向反射条件，反称无证据"}
+{"qid": "S4-02", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "遗漏致密基底层与横向合并判别，且有“超临界流特有”表述错误"}
+{"qid": "S4-02", "variant": "A4_claims", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确、证据较具体，但漏掉致密基底层和横向合并两个关键判据"}
+{"qid": "S4-03", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 1, "wrong_fact": false, "rationale": "未答出内部波侧向反射与单向浊流干涉这一核心条件，反而称材料不足，覆盖严重缺失。"}
+{"qid": "S4-03", "variant": "A5_keywords", "correctness": 1, "evidence": 1, "coverage": 1, "wrong_fact": true, "rationale": "答案误称材料无内部波与干涉证据，未答出盆地边缘反射及干涉条件。"}
+{"qid": "S4-03", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 1, "wrong_fact": true, "rationale": "未答出侧向反射与向北浊流干涉，反称材料不足，与参考要点冲突"}
+{"qid": "S4-03", "variant": "A4_claims", "correctness": 1, "evidence": 2, "coverage": 1, "wrong_fact": true, "rationale": "否认内部波干涉，遗漏侧向反射与Verghereto/Lamone关键条件"}
+{"qid": "S4-02", "variant": "A5_keywords", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "遗漏致密基底与合并构造，且上/下游坡不对称描述相反"}
+{"qid": "S4-04", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "核心反例错置：巴尔塔组应归因可容纳空间减小而非供给过剩，且漏干旱高蒸发反例"}
+{"qid": "S4-04", "variant": "A4_claims", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且证据具体，但遗漏N1bl2-N1bl3与干旱高蒸发低供给的关键限定。"}
+{"qid": "S4-04", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "巴尔塔组误归供给驱动，遗漏可容纳空间减小与干旱低供给高蒸发反例"}
+{"qid": "S4-05", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向合理且案例具体，但遗漏Nanaimo组、DU6波状构造及LFR/UFR交替等核心要点。"}
+{"qid": "S4-05", "variant": "A1_rand", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "方向正确且案例具体，但将HCS误作水平层理，且遗漏糊状砾岩、Nanaimo组、DU6及LFR/UFR交替等核心要点。"}
+{"qid": "S4-05", "variant": "A2_mismatch", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "HCS释义错误，且漏Nanaimo、DU6、LFR/UFR等关键要点"}
+{"qid": "S4-04", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确但漏N1bl2–N1bl3相相似与干旱高蒸发低供给，证据部分偏离。"}
+{"qid": "S4-05", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "遗漏Nanaimo组、DU6及LFR/UFR交替等核心证据，且HCS误作水平层理"}
+{"qid": "S4-06", "variant": "C4", "correctness": 5, "evidence": 5, "coverage": 5, "wrong_fact": false, "rationale": "结论、机制、具体证据与例外条件均覆盖，事实无明显错误。"}
+{"qid": "S4-04", "variant": "A5_keywords", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "覆盖气候与水动力反例，但漏可容纳空间减小、加积/退积及N1bl2-N1bl3关键限定。"}
+{"qid": "S4-04", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "遗漏干旱高蒸发低供给及加积/退积，巴尔塔组供给表述有张力"}
+{"qid": "S4-05", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "关键参考案例未覆盖，且HCS释义及Frd低于1属超临界有误"}
+{"qid": "S4-05", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "遗漏Nanaimo组、DU6和LFR/UFR交替等要点，且HCS释义错误。"}
+{"qid": "S4-06", "variant": "A4_claims", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但缺失交错层理厚度等关键沉积证据及海湾凹陷例外"}
+{"qid": "S4-06", "variant": "A3_grounds", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但漏交错层理厚度等关键沉积证据及海岸线凹陷例外"}
+{"qid": "S4-06", "variant": "A1_rand", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "方向正确，但遗漏海岸线凹陷例外与交错层理厚度等关键沉积相证据，覆盖不全。"}
+{"qid": "S4-06", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "方向正确，但漏关键交错层理变薄证据，例外混入浊流概念。"}
+{"qid": "S4-07", "variant": "C4", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "始新世误作古新世；漏断层控制陡坡背景，但证据较具体。"}
+{"qid": "S4-07", "variant": "A4_claims", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "将超密度流主因归于淡水湖泊并否认海洋斜积体，与参考的断层陡坡背景冲突"}
+{"qid": "S4-06", "variant": "A5_keywords", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "结论方向正确，但缺海岸凹陷例外及交错层理变薄证据，引用存疑"}
+{"qid": "S4-07", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "年代中/上新世矛盾，且漏核心斯匹次卑尔根证据与判别条件。"}
+{"qid": "S4-07", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "关键地貌背景缺失，且Orinoco时代表述矛盾；证据具体但偏离核心参考。"}
+{"qid": "S4-08", "variant": "A2_mismatch", "correctness": 2, "evidence": 4, "coverage": 3, "wrong_fact": true, "rationale": "潮汐标志与参考要点相反（应为稳定单向流、无流向反转），且气候误作半湿润亚热带"}
+{"qid": "S4-08", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "潮汐影响系统能量与流向标志答反，气候和地下水位判断与参考冲突。"}
+{"qid": "S4-08", "variant": "C4", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "气候背景与潮汐流向标志均与参考要点相反，漏关键点"}
+{"qid": "S4-07", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "斯匹次卑尔根等案例正确，却漏掉陡坡-断层边缘这一关键前提，证据多为内部图谱引用"}
+{"qid": "S4-08", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "潮汐段称有流向逆转与双向流，与参考要点稳定单向流、无逆转直接冲突"}
+{"qid": "S4-08", "variant": "A5_keywords", "correctness": 1, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "潮汐部分将稳定单向无反向误答为能量交替与流向反转，与要点冲突"}
+{"qid": "S4-08", "variant": "A4_claims", "correctness": 1, "evidence": 4, "coverage": 2, "wrong_fact": true, "rationale": "潮汐标志与参考要点相反，干裂气候解释缺失"}
+{"qid": "S4-07", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "方向基本正确，但遗漏陡坡断层背景与关键构造证据，且部分归类混淆。"}
+{"qid": "S5-01", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "Cyclic Steps证据较具体，但Delta Front/Mouthbar几何与内部结构缺失且与参考冲突，尺度描述不符"}
+{"qid": "S5-01", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "迁移方向与参考要点相反，Delta Front内部结构关键证据缺失，证据多无出处"}
+{"qid": "S5-01", "variant": "A5_keywords", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "循环台阶证据具体，但三角洲前缘/河口坝几何形态与反粒序结构缺失，横向延展排除理由与参考相悖"}
+{"qid": "S5-01", "variant": "C4", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "三角洲前缘内部结构与机制缺失并误称材料未提供，循环台阶证据偏河流冲刷"}
+{"qid": "S5-01", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "CS迁移方向/角度与参考冲突，Delta内部结构缺失，证据不可核查"}
+{"qid": "S5-01", "variant": "A4_claims", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "循环台阶部分证据尚可，但河口坝误提热事件，三角洲几何与内部结构关键点缺失。"}
+{"qid": "S5-02", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "反沙丘部分较具体，但三角洲平原平面展布缺失，且“向上变细、砂质增加”自相矛盾。"}
+{"qid": "S5-02", "variant": "C4", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "反沙丘部分具体，但三角洲平原漏平面展布与剖面过渡，证据部分空泛"}
+{"qid": "S5-02", "variant": "A3_grounds", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "反沙丘部分较具体，但误称材料未提供三角洲平原证据，漏掉关键对比"}
+{"qid": "S5-02", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "核心机制正确，但三角洲平原平面展布与剖面过渡缺失，证据多为图谱实体不具体"}
+{"qid": "S5-02", "variant": "A4_claims", "correctness": 2, "evidence": 4, "coverage": 4, "wrong_fact": true, "rationale": "层理与成因证据具体，但漏辫状河道/多向水流，且“向上变细且砂质增加”自相矛盾"}
+{"qid": "S5-03", "variant": "A4_claims", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "漏答浊流床形向上游迁移及距离角度，VDR垂直加积和超临界流特征缺失"}
+{"qid": "S5-03", "variant": "A3_grounds", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确但漏浊流向上游迁移、角度及无唇部崩塌，证据缺数值文献"}
+{"qid": "S5-03", "variant": "A2_mismatch", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向大体正确，但漏浊流上坡迁移距离、角度及无唇部崩塌等关键证据，证据空泛。"}
+{"qid": "S5-03", "variant": "A5_keywords", "correctness": 1, "evidence": 1, "coverage": 1, "wrong_fact": true, "rationale": "未回答区分标准，且否认材料有浊流上游迁移等证据，与参考要点冲突"}
+{"qid": "S5-04", "variant": "C4", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "潮汐通道层序误为向上变粗，漏透镜状体与砂泥比变化；构造名称较具体但缺文献。"}
+{"qid": "S5-03", "variant": "A1_rand", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "宏观堆积样式描述基本正确，但漏掉浊流上游迁移距离、爬升角及河流超临界流特征，证据空泛"}
+{"qid": "S5-04", "variant": "A2_mismatch", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "区分基本正确，但漏掉透镜状沉积体、砂泥比与气候季节性，证据多为图谱标注不够可核查。"}
+{"qid": "S5-04", "variant": "A3_grounds", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "对称与不对称波纹区分方向正确，但漏透镜状沉积体、砂泥比变化及气候季节性，证据多为内部引用"}
+{"qid": "S5-03", "variant": "C4", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "漏浊流上游迁移、角度及无唇部崩塌等关键证据，且时代偏移。"}
+{"qid": "S5-02", "variant": "A5_keywords", "correctness": null, "evidence": null, "coverage": null, "wrong_fact": null, "rationale": "PARSE_FAIL"}
+{"qid": "S5-04", "variant": "A5_keywords", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "波浪与河流区分具体，但潮汐缺形态特征，漏透镜体与砂泥比变化"}
+{"qid": "S5-05", "variant": "A1_rand", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "总体正确且构造证据具体，但古水流具体指示及三角洲口坝区分缺失，覆盖不全。"}
+{"qid": "S5-05", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "覆盖较全且证据具体，但未明确口坝及缺三维时的具体判别流程"}
+{"qid": "S5-04", "variant": "A1_rand", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "区分思路正确、证据具体，但漏透镜状体与砂泥比变化，个别直脊波纹归属过度简化"}
+{"qid": "S5-05", "variant": "A2_mismatch", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "事实基本正确，证据具体；但未提三角洲口坝及冰前平原古水流一致性，覆盖有漏。"}
+{"qid": "S5-05", "variant": "A3_grounds", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "主体正确且覆盖三方面，但部分证据超出给定材料，三角洲口坝等区分要点略漏。"}
+{"qid": "S5-06", "variant": "A2_mismatch", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "结构特征与成因解释正确，Tajau等实例具体；但漏平面-切向交错层理，SCS译名欠准"}
+{"qid": "S5-05", "variant": "A5_keywords", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确、证据较具体；古水流通道/封盖层及冰前平原背景一致性覆盖不足"}
+{"qid": "S5-04", "variant": "A4_claims", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "区分方向正确、证据具体；但漏透镜状体与砂泥比，直脊波纹归属略混。"}
+{"qid": "S5-05", "variant": "A4_claims", "correctness": 4, "evidence": 4, "coverage": 4, "wrong_fact": false, "rationale": "内容基本正确且证据具体；三角洲口坝区分略欠，个别细节过度引申"}
+{"qid": "S5-06", "variant": "A4_claims", "correctness": 3, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "方向正确且Tajau例证具体，但漏平面-切向交错层理，部分下滩面内容混淆，深海论证不完整"}
+{"qid": "S5-06", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "遗漏Tajau实例，且误称超临界沙丘以高角度下游倾斜层理为特征。"}
+{"qid": "S5-07", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "遗漏生物扰动缺失与米尺级逃逸构造等关键判据，且将backset laminae误作背斜构造、swaley层理误作沙纹交错层理。"}
+{"qid": "S5-07", "variant": "C4", "correctness": 4, "evidence": 2, "coverage": 3, "wrong_fact": false, "rationale": "遗漏米尺级逃逸构造与泥炭沼泽上倾限等关键判别，证据缺乏可核查文献。"}
+{"qid": "S5-07", "variant": "A2_mismatch", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "HCS误作水平层理，漏逃逸构造与泥炭沼泽上倾限，证据不可核查"}
+{"qid": "S5-06", "variant": "A1_rand", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "方向正确，但将上滩面置于SWWB–FWWB间有误，且未用Tajau等关键实例。"}
+{"qid": "S5-06", "variant": "C4", "correctness": 4, "evidence": 4, "coverage": 3, "wrong_fact": false, "rationale": "主体正确，Tajau例证到位；但漏平面-切向交错层理与向上水动力增强。"}
+{"qid": "S5-07", "variant": "A4_claims", "correctness": 3, "evidence": 2, "coverage": 2, "wrong_fact": false, "rationale": "方向正确，但遗漏SSD无生物扰动、米级逃逸构造及滨岸上倾限/煤层关系等关键判别。"}
+{"qid": "S5-07", "variant": "A5_keywords", "correctness": 2, "evidence": 2, "coverage": 2, "wrong_fact": true, "rationale": "将backset laminae误称背斜，漏掉生物扰动缺失与逃逸构造等关键判别依据。"}
+{"qid": "S5-07", "variant": "A3_grounds", "correctness": 3, "evidence": 3, "coverage": 2, "wrong_fact": false, "rationale": "遗漏SSD生物扰动缺失、逃逸构造及滨岸相泥炭沼泽上倾限等核心判别依据。"}
+{"qid": "S5-08", "variant": "A1_rand", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "将HCS误作水平层理，且未用关键证据；区分框架有但遗漏梯度与退水期层理。"}
+{"qid": "S5-06", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 2, "wrong_fact": true, "rationale": "方向大体对，但误判方向举反，且将HCS置于FWWB之上有误，漏Tajau实例与平面切向层理"}
+{"qid": "S5-08", "variant": "A2_mismatch", "correctness": 3, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "描述基本正确，但漏退水期上覆交错层理与碳酸盐-硅质交替判据，证据偏泛"}
+{"qid": "S5-08", "variant": "C4", "correctness": 4, "evidence": 3, "coverage": 3, "wrong_fact": false, "rationale": "框架正确，构造名称具体；但漏决口退水期上覆交错层理及碳酸盐交替层，证据缺文献"}
+{"qid": "S5-08", "variant": "A3_grounds", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "方向对但术语有误，且遗漏决口驱动与退水期上覆交错层理等关键要点。"}
+{"qid": "S5-08", "variant": "A5_keywords", "correctness": 2, "evidence": 3, "coverage": 3, "wrong_fact": true, "rationale": "方向正确但术语有误，且漏决口后上覆交错层理与碳酸盐交互等要点。"}
+{"qid": "S5-08", "variant": "A4_claims", "correctness": 2, "evidence": 2, "coverage": 3, "wrong_fact": true, "rationale": "方向对但将swaley层理误称沙纹、splay误作边滩，且漏退水期上覆交错层理。"}

@@ -1,0 +1,31 @@
+# 本地环境与密钥
+.venv/
+.env
+*.key
+auth.json
+
+# 不随仓库分发的语料与索引（版权 / 体积）
+docs/
+kb_storage/
+logs/
+.cache/
+*.pdf
+
+# 大体积可再生向量缓存
+*.npy
+*.npz
+bench/runs/answers_backup.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# 临时文件
+*.log
+_srv.log
+_seeds.py
+_public_sanitize.py
+.DS_Store
+Thumbs.db

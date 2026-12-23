@@ -1,0 +1,994 @@
+{
+ "generated_at": "2026-11-30T22:18:00",
+ "count": 40,
+ "questions": [
+  {
+   "id": "S1-01",
+   "type": "S1",
+   "question": "在研究小半径扇体（small-radius fan）及高淤积率滑道-池（chute-and-pool）床沙形态时，水跃（hydraulic jump）现象是如何被识别并解释其成因的？请结合沉积构造特征与流体力学机制，说明水跃在扇体末端或床沙形态演变中的具体表现及其触发条件。",
+   "key_points": [
+    "在扇体末端（channel-lobe transition），狭窄的冲刷槽（narrow scours）中包含极局部来源的泥质砾石（mud clasts），这是水跃过程的典型沉积证据。",
+    "超临界流在遇到障碍物或达到最大高程时受阻（choke），导致水流向上扩展并发生强烈水跃，这种机制控制了扇体末端的相序边界和沉积终止。",
+    "在高淤积率滑道-池床沙形态中，水跃发生在床沙形态的凹槽（pool）内，其形成与反沙丘（antidune）的破碎及波相变有关，最终导致水跃被冲刷清除。",
+    "水跃的发生与流态从超临界向亚临界的转变密切相关，当顺位水深（sequent depth）不足以维持流动时，障碍物会迫使水流发生水跃。"
+   ],
+   "why_hard": "需要综合不同地质背景（扇体末端与床沙形态）下的水跃证据，区分沉积构造特征（如泥质砾石、冲刷槽）与流体力学机制（如受阻、超临界流转变），并理解水跃在不同沉积环境中的具体表现和触发条件。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "299d985a96eee774",
+    "776731eacf8e37fe"
+   ],
+   "gold_claims": [
+    "1e436f6055d262b6-c0012",
+    "299d985a96eee774-c0004",
+    "299d985a96eee774-c0007",
+    "299d985a96eee774-c0008",
+    "776731eacf8e37fe-c0002",
+    "776731eacf8e37fe-c0007"
+   ],
+   "seed_topic": "Hydraulic Jump",
+   "seed_stub": "Narrow scours including mud clasts of very local origin suggest hydraulic jump processes in agreement with dep | The facies-bounded termination of the supra-fan is here related to its maximum elevatio"
+  },
+  {
+   "id": "S1-02",
+   "type": "S1",
+   "question": "在深水沉积体系中，如何从岩相特征和几何形态上确证“循环台阶”（cyclic steps）的存在？请结合现代海底观测与古地层记录，说明其典型的沉积构造特征、尺度参数以及形成机制。",
+   "key_points": [
+    "循环台阶的沉积物具有勺状或铲状几何形态，表现为低角度向上倾斜的背集叠置模式（backset stacking）。",
+    "其沉积体规模通常为数十米长宽，厚度小于1米，且伴随低角度的凹形或凸形层理。",
+    "现代观测与古地层对比显示，这类沉积物具有约40-55米的波长和1.5-3.0米的波高，并伴有39%-74%的沉积物再改造。",
+    "其形成机制与低堆积条件下、具有致密底层的高密度浊流所形成的循环台阶床型直接相关。"
+   ],
+   "why_hard": "需要综合现代海底重复测深数据与古地层露头记录，将具体的几何形态、尺度参数与特定的流体动力学机制（低堆积、致密底层浊流）进行跨时空关联。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "4949efb978812ba0"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0001",
+    "2cc0079c07c89784-c0002",
+    "2cc0079c07c89784-c0027",
+    "2cc0079c07c89784-c0029",
+    "2cc0079c07c89784-c0037",
+    "4949efb978812ba0-c0006"
+   ],
+   "seed_topic": "Cyclic Steps",
+   "seed_stub": "Similar deposit dimensions, facies and architecture are observed in all datasets, which span different turbidi | These results support process-based relationships for these deposits, associated with s"
+  },
+  {
+   "id": "S1-03",
+   "type": "S1",
+   "question": "在研究深水重力流沉积时，如何从沉积相特征和垂向叠置关系上区分由高密度浊流直接搬运形成的砂岩，与由湖底滑坡或碎屑流演化而来的浊流沉积？请结合具体沉积构造和相带变化说明两者的成因差异。",
+   "key_points": [
+    "高密度浊流直接搬运形成的砂岩通常表现为块状或牵引主导相，如能抑制边界层湍流的高速率落物沉积，或牵引地毯相，记录高密度浊流向北搬运中粒砂的过程。",
+    "由滑坡或碎屑流演化而来的浊流沉积，其垂向叠置关系反映重力流过程从沉积物滑坡到碎屑流，再转化为浊流，常伴有液化和软沉积变形构造。",
+    "高密度浊流直接搬运的砂岩与滑坡/碎屑流演化浊流沉积在沉积构造上有明显区别，前者以块状或牵引相为主，后者以混乱层理和软沉积变形构造为特征。"
+   ],
+   "why_hard": "需要综合多篇文献中关于浊流沉积相特征和垂向叠置关系的描述，区分不同成因机制下的沉积特征，不能仅凭单一文献的结论作答。",
+   "gold_docs": [
+    "001c21cfb2c1454a",
+    "bbf6637069f551a9",
+    "db141f629d2c19cb"
+   ],
+   "gold_claims": [
+    "001c21cfb2c1454a-c0005",
+    "001c21cfb2c1454a-c0007",
+    "001c21cfb2c1454a-c0009",
+    "bbf6637069f551a9-c0002",
+    "bbf6637069f551a9-c0039",
+    "db141f629d2c19cb-c0003"
+   ],
+   "seed_topic": "turbidity currents",
+   "seed_stub": "massive facies A1 is interpreted as deposited by high rates of fallout able to suppress the turbulence at the  | These types of variations can be induced by constructive and destructive interferences "
+  },
+  {
+   "id": "S1-04",
+   "type": "S1",
+   "question": "在探讨沉积物供给与容纳空间平衡关系时，Green River组、Balta组以及魁北克Portneuf–Forestville三角洲复合体分别呈现出怎样的沉积响应特征？请结合具体地层单元，说明这些案例中沉积物供给量的变化是如何导致沉积体系从进积转向退积或侵蚀的。",
+   "key_points": [
+    "Green River组第三阶段R区段表现为加积至退积叠置，且富含深湖泥岩和蒸发岩，指示低沉积物供给与高蒸发率导致容纳空间超过供给量。",
+    "Balta组晚期米ocene地层显示大规模进积，归因于前陆盆地演化末期沉积物供给过剩，同时上部砂质比例增加反映容纳空间减小而供给量相对稳定。",
+    "魁北克Portneuf–Forestville复合体中，冰缘后退导致沉积物供给急剧下降，引发从三角洲平原堆积向河流深切及海岸侵蚀的转变。"
+   ],
+   "why_hard": "需要综合三篇不同文献中关于不同地质年代和地区的具体案例，区分‘供给过剩导致进积’与‘供给不足导致退积/侵蚀’两种相反机制，并准确对应到具体的地层单元和成因解释。",
+   "gold_docs": [
+    "1ba490e116b8e001",
+    "1e436f6055d262b6",
+    "75b45fa7e1f8a1dc",
+    "98e21de191092f85"
+   ],
+   "gold_claims": [
+    "1ba490e116b8e001-c0010",
+    "1ba490e116b8e001-c0028",
+    "1e436f6055d262b6-c0015",
+    "75b45fa7e1f8a1dc-c0042",
+    "98e21de191092f85-c0031",
+    "98e21de191092f85-c0034"
+   ],
+   "seed_topic": "Sediment Supply",
+   "seed_stub": "In R zones within Phase 3 strata, parasequences stack aggradationally to retrogradationally, indicating accomm | relatively low sediment supply conditions plus high evaporative rates from aridity char"
+  },
+  {
+   "id": "S1-05",
+   "type": "S1",
+   "question": "在研究超临界流（Supercritical Flow）的沉积响应时，不同研究对特定层序中观察到的波状层理或交错层理是否由超临界流（如反沙丘、急流-深潭）形成存在分歧。请结合相关地质证据，说明哪些具体的沉积特征被确认为超临界流的标志，哪些特征被明确排除为超临界流成因，并解释这种判别差异背后的流体动力学机制。",
+   "key_points": [
+    "DU6下部相组合中波长5-10米的波状层理和层间接触面是超临界流条件的强有力证据。",
+    "SL层序中的层理结构并非由超临界流（如反沙丘、急流-深潭或循环台阶）生成，因为缺乏典型的向上游倾斜层理或水平层理优势。",
+    "超临界流在河道出口处因壅塞（choke）产生强烈的水跃（hydraulic jump），导致向上扩展并终止于‘pappy’砾状砂岩及基底液化。",
+    "数值模拟证实了与超临界流相关的池子填充与排空过程产生的低频流不稳定性，这与野外观察到的沉积特征相符。"
+   ],
+   "why_hard": "需要综合正反两方面的证据：既要识别出支持超临界流的波状层理和水跃特征，又要准确排除看似相似但成因不同的层理结构，并理解其背后的流体动力学机制（如壅塞、水跃、池子动力学）。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "299d985a96eee774",
+    "776731eacf8e37fe",
+    "a3106b06b11ea9c7",
+    "ee0b775f3ba19ab6",
+    "f99285bf5a4d817c"
+   ],
+   "gold_claims": [
+    "1e436f6055d262b6-c0024",
+    "776731eacf8e37fe-c0025",
+    "a3106b06b11ea9c7-c0035",
+    "ee0b775f3ba19ab6-c0010",
+    "f99285bf5a4d817c-c0001",
+    "299d985a96eee774-c0004"
+   ],
+   "seed_topic": "Supercritical Flow",
+   "seed_stub": "Large undulations in the lower facies assemblage of DU6 strongly suggest supercritical flows conditions (Field | A similar lower-frequency flow unsteadiness associated with the filling and emptying of"
+  },
+  {
+   "id": "S1-06",
+   "type": "S1",
+   "question": "在缺乏海岸凹入构造的海峡环境中，潮汐流在横剖面上的流速分布有何特征？这种流速差异如何影响海峡边缘沉积物的分选与再改造过程？",
+   "key_points": [
+    "潮汐流在海峡轴线处流速最快，向边缘方向因浅底摩擦效应而减速",
+    "大洪水期潮汐流平行于海岸线发生横向扩展，导致海峡边缘系统（如三角洲或岸滩）被分选",
+    "密度流事件的沉积记录被潮汐流逐步再改造",
+    "沉积物中缺乏波浪相关构造，表明沉积发生在平均天气浪基面以下，潮汐和重力流过程主导了相特征的形成"
+   ],
+   "why_hard": "需要综合海峡潮汐流动力学特征（轴线快、边缘慢）与沉积响应（分选、再改造、缺乏波浪构造）之间的因果关系，单篇文献难以完整呈现从流体力学到沉积记录的全过程。",
+   "gold_docs": [
+    "6eec107c11a70829",
+    "75b45fa7e1f8a1dc"
+   ],
+   "gold_claims": [
+    "6eec107c11a70829-c0003",
+    "6eec107c11a70829-c0007",
+    "6eec107c11a70829-c0011",
+    "6eec107c11a70829-c0029",
+    "6eec107c11a70829-c0034",
+    "75b45fa7e1f8a1dc-c0013"
+   ],
+   "seed_topic": "tidal currents",
+   "seed_stub": "Tidal ravinements in straits may derive from a process of lateral expansion of the tidal currents flowing para | Tidal-influenced sedimentation dominated over the fluvial-influenced processes during t"
+  },
+  {
+   "id": "S1-07",
+   "type": "S1",
+   "question": "在识别由河流供给的高浊度流（hyperpycnal flows）形成的沉积物时，不同地质环境（如陆架边缘、湖泊或三角洲）中常见的沉积构造特征有哪些？此外，地形坡度在这一过程的发生中起到了什么关键作用？",
+   "key_points": [
+    "沉积物常表现为细粒或中粒浊积岩，具有逆粒序或逆-正粒序特征",
+    "常见沉积构造包括爬升波痕、软沉积物变形结构以及侵蚀面",
+    "陡峭的地形梯度（如断层控制边缘）是形成超临界流条件的重要前提",
+    "这些特征通常与高含沙量的河流洪水事件或周期性河流排放有关"
+   ],
+   "why_hard": "需要综合多篇文献中关于不同地质背景下高浊度流沉积物的微观构造特征（如粒序、波痕）以及宏观地形控制因素（如坡度、断层），才能完整回答其识别标志和形成机制。",
+   "gold_docs": [
+    "0a767b18365d0ad6",
+    "1ba490e116b8e001",
+    "1e436f6055d262b6",
+    "6eec107c11a70829",
+    "bbf6637069f551a9"
+   ],
+   "gold_claims": [
+    "0a767b18365d0ad6-c0042",
+    "1ba490e116b8e001-c0020",
+    "1e436f6055d262b6-c0003",
+    "6eec107c11a70829-c0032",
+    "bbf6637069f551a9-c0003",
+    "bbf6637069f551a9-c0023"
+   ],
+   "seed_topic": "hyperpycnal flows",
+   "seed_stub": "Slope gullies (i.e. chutes of up to 3 m thick and 50 to 100 m wide) were also documented in the Eocene clinoth | Mouth bar deposits are interpreted to be products of erosive hyperpycnal flows generate"
+  },
+  {
+   "id": "S1-08",
+   "type": "S1",
+   "question": "在分析河流或三角洲沉积体系时，如何依据岩相特征与生物扰动证据来判别河道的水动力稳定性及水环境性质？请结合不同地质背景下的研究，说明哪些具体证据支持河道处于单向稳定流态，哪些证据表明河道存在间歇性干涸或受海洋/半咸水影响，并解释低容纳空间条件下河道迁移对沉积记录的影响。",
+   "key_points": [
+    "岩相组合（如块状至交错层理、中-良好分选）指示河道处于能量稳定、单向流动且无逆流证据的环境",
+    "层理边界处出现的干裂（desiccation cracks）是河道间歇性（季节性或年际）干涸的直接证据，常见于干旱至半干旱气候",
+    "双壳类生物扰动（如Climactichnites）的普遍存在排除了河道被淡水持续主导的可能性，暗示受海洋或半咸水影响",
+    "低容纳空间条件下，河道与河道带会反复侵蚀（scour back and forth），导致早期沉积物被破坏，河道及泛滥平原细粒物质被移除"
+   ],
+   "why_hard": "需要综合岩相学、生物扰动学及沉积动力学知识，从不同文献中提取关于水动力稳定性、气候指示及容纳空间控制的分散证据，并建立跨文献的逻辑联系。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "ad51601db2201fc2",
+    "bbf6637069f551a9",
+    "c2c4cf7cb31fd143",
+    "c4188c5facb7b174",
+    "e87fbc8542990042"
+   ],
+   "gold_claims": [
+    "1e436f6055d262b6-c0010",
+    "ad51601db2201fc2-c0005",
+    "bbf6637069f551a9-c0015",
+    "c2c4cf7cb31fd143-c0015",
+    "c4188c5facb7b174-c0027",
+    "e87fbc8542990042-c0008"
+   ],
+   "seed_topic": "channels",
+   "seed_stub": "The number and the limited size of the channels suggest a network of relatively small channels rather than a t | Lithofacies associated with this element indicate that channels were subject to stable "
+  },
+  {
+   "id": "S2-01",
+   "type": "S2",
+   "question": "在含 Chicxulub 撞击喷出物与恐龙化石的 K–Pg 界线砂岩层中，其沉积成因存在哪两种竞争性解释？请分别说明各自的搬运机制与对应的沉积构造证据。",
+   "key_points": [
+    "一种解释认为这些层是多次海啸波列产生的减速回流（backwash currents）快速堆积而成。",
+    "另一种解释（Slootman et al., 2019）认为这些层由超临界沉积物密度流（supercritical sediment-density underflows）形成。",
+    "两说的分歧在于同一套沉积构造（如反沙丘/丘状层理）究竟指示破碎波产生的回流，还是超临界流的水跃过程。"
+   ],
+   "why_hard": "需要同时给出两种对立机制及其各自的构造依据，闭卷容易张冠李戴。",
+   "gold_docs": [
+    "099a62c7ab3a83b1",
+    "776731eacf8e37fe"
+   ],
+   "gold_claims": [
+    "099a62c7ab3a83b1-c0022",
+    "776731eacf8e37fe-c0008"
+   ],
+   "seed_topic": "",
+   "seed_stub": "Schulte et al. vs Slootman et al.：海啸回流 vs 超临界密度流"
+  },
+  {
+   "id": "S2-02",
+   "type": "S2",
+   "question": "在深水沉积序列中，Type B 沉积物常与 Type C、D 床层垂直叠置，且多发育于沟槽化上斜坡。针对这类以 Type B 为主的沉积物，学界对其成因机制存在不同看法：一种观点认为其源于低-中等强度的内聚碎屑流，另一种则主张是稳定、低内聚的碎屑流或持续液化沉积流。请说明这两种竞争性解释各自的核心依据是什么？",
+   "key_points": [
+    "Type B 沉积物优先发育于沟槽化上斜坡，支持其由低-中等强度内聚碎屑流形成的观点",
+    "Type B、C、D 床层的垂直叠置及层间剪切构造，支持稳定、低内聚碎屑流或持续液化沉积流的解释",
+    "两种解释分别基于沉积物的空间分布特征与层序叠置结构的不同证据"
+   ],
+   "why_hard": "需要同时整合空间分布（沟槽化上斜坡）与层序结构（垂直叠置、剪切构造）两类不同维度的证据，才能区分两种竞争性成因机制，单一文献无法完整回答。",
+   "gold_docs": [
+    "0a767b18365d0ad6",
+    "bbf6637069f551a9"
+   ],
+   "gold_claims": [
+    "0a767b18365d0ad6-c0019",
+    "bbf6637069f551a9-c0027"
+   ],
+   "seed_topic": "",
+   "seed_stub": "Type B deposits occur preferentially in the gullied upper-slope part of the succession and likely result from low to moderate-strength cohesive debris flows (Ta || The vertical successive stacking of "
+  },
+  {
+   "id": "S2-03",
+   "type": "S2",
+   "question": "在深海浊流或碎屑流沉积物中，砾石或泥砾的磨圆度常被用来推断搬运距离。然而，针对富含碎屑的沉积层，关于磨圆度与搬运距离的关系，学界存在不同观点。请结合相关研究，说明为什么有学者认为磨圆度高的碎屑指示了长距离搬运，而另一些学者却认为棱角分明的泥砾反而暗示了短距离搬运和快速溃决？",
+   "key_points": [
+    "磨圆度高、分选好的砂岩砾石可能暗示了长距离的搬运过程。",
+    "棱角分明的泥砾表明磨蚀作用有限，暗示了较短的搬运距离。",
+    "棱角分明的泥砾还指示了碎屑被卷入后发生了快速的溃决。"
+   ],
+   "why_hard": "需要综合不同文献中对同一现象（磨圆度与搬运距离关系）的竞争性解释，并区分不同碎屑类型（砂岩砾石 vs 泥砾）所指示的不同搬运机制。",
+   "gold_docs": [
+    "0a767b18365d0ad6",
+    "a3106b06b11ea9c7"
+   ],
+   "gold_claims": [
+    "0a767b18365d0ad6-c0024",
+    "a3106b06b11ea9c7-c0007"
+   ],
+   "seed_topic": "",
+   "seed_stub": "The clast-rich character of the low to moderate-strength cohesive debris-flow deposits suggests that they may have transported sediment over longer distances do || Angular shapes of mud-clasts indicat"
+  },
+  {
+   "id": "S2-04",
+   "type": "S2",
+   "question": "在深湖或深水环境中，当观察到大规模干净砂岩层中混杂着不同大小的泥岩砾石时，学界对其成因存在不同看法。请结合相关研究，说明这些泥岩砾石究竟是被解释为高密度流体（如浊流）的产物，还是源于中等至高强度的内聚性碎屑流？这两种竞争性解释各自依据哪些具体的沉积学特征（如分选性、砾石形态等）来支持其观点？",
+   "key_points": [
+    "高密度流体（浊流）观点认为，泥岩砾石沿离散层位出现且分选性差，是指示高密度流体沉积而非碎屑流的证据。",
+    "碎屑流观点认为，泥岩砾石大小不一且出现在层序的任何部分，反映了其作为中等至高强度内聚性碎屑流的起源。",
+    "碎屑流观点进一步指出，泥岩砾石边缘呈锯齿状或向两端变细，是由于整体固结和突然尖灭造成的，这支持了内聚性碎屑流的解释。"
+   ],
+   "why_hard": "需要区分两种竞争性成因模型（高密度流体 vs. 内聚性碎屑流），并准确对应各自依赖的微观沉积特征（如砾石分布、边缘形态），不能混淆不同文献中的证据归属。",
+   "gold_docs": [
+    "0b73187ae3195eeb",
+    "bbf6637069f551a9"
+   ],
+   "gold_claims": [
+    "0b73187ae3195eeb-c0020",
+    "bbf6637069f551a9-c0004"
+   ],
+   "seed_topic": "",
+   "seed_stub": "Poorly sorted grain size and mudstone clasts occurring along discrete horizons in the massive clean part are indicative of high-density currents deposits rather || Different sizes of mud clasts are ca"
+  },
+  {
+   "id": "S2-05",
+   "type": "S2",
+   "question": "在粗粒、块状且分选差的浊积岩或混合事件层中，出现泥岩碎屑和极少的黏土含量时，沉积学家对其成因机制存在不同解释。请说明：1）支持高密度流（如高密度浊流）解释的沉积学证据是什么？2）支持非黏性碎屑流或超浓缩密度流（颗粒流）解释的证据又是什么？",
+   "key_points": [
+    "支持高密度流解释的证据是：在块状洁净部分沿离散层位出现分选差的粒度和泥岩碎屑，指示高密度流沉积而非碎屑流。",
+    "支持非黏性碎屑流解释的证据是：粗粒基质中黏土含量极少，表明为非黏性碎屑流。",
+    "支持超浓缩密度流（颗粒流）解释的证据是：良好的分选和缺乏正常粒序，暗示超浓缩密度流（颗粒流）是主要搬运机制。"
+   ],
+   "why_hard": "需要区分不同文献对同一沉积现象（块状粗粒层含泥岩碎屑）提出的竞争性解释，并准确对应各自的沉积学证据，不能混淆高密度流与碎屑流的判别标准。",
+   "gold_docs": [
+    "0b73187ae3195eeb",
+    "a3106b06b11ea9c7"
+   ],
+   "gold_claims": [
+    "0b73187ae3195eeb-c0020",
+    "a3106b06b11ea9c7-c0023"
+   ],
+   "seed_topic": "",
+   "seed_stub": "Poorly sorted grain size and mudstone clasts occurring along discrete horizons in the massive clean part are indicative of high-density currents deposits rather || In particular, negligible presence o"
+  },
+  {
+   "id": "S2-06",
+   "type": "S2",
+   "question": "在澳大利亚新南威尔士州的Neslen组下部，关于其向上变浅或变深序列的成因，学界存在不同看法。请结合相关研究，说明该地层单元向上演化的主要趋势是什么？并解释为何有学者认为这是海侵事件，而另一学者则将其归因于容纳空间生成速率与沉积物供给速率的相对变化？",
+   "key_points": [
+    "Neslen组下部向上表现为海洋过程增强，记录了海侵事件",
+    "海侵速率的变化受海平面升降速率或沉积物供给量波动的影响",
+    "TCSB底部被解释为最大海泛面（MFS），其底部具有尖锐接触关系",
+    "BBSB底部存在相变错位，且横向延伸至少18公里",
+    "向上河道尺寸变化及潮汐影响证据反映了容纳空间生成速率降低，而沉积物供给速率稳定或增加"
+   ],
+   "why_hard": "需要区分同一地层单元在不同文献中被解释为海侵还是容纳空间/沉积物供给平衡变化的竞争性观点，并整合具体的地层界面证据（如MFS、相变错位）来支撑各自的解释。",
+   "gold_docs": [
+    "1ee6e3549acdce4e",
+    "ad51601db2201fc2"
+   ],
+   "gold_claims": [
+    "1ee6e3549acdce4e-c0004",
+    "ad51601db2201fc2-c0014"
+   ],
+   "seed_topic": "",
+   "seed_stub": "The successive increase in marine processes preserved upwards from the MPZ to the BBSB and ultimately to the TCSB indicates that the lower Neslen Formation reco || The overall up-succession change in "
+  },
+  {
+   "id": "S2-07",
+   "type": "S2",
+   "question": "在实验水槽中，当水流总体保持恒定但床面形态发生周期性变化时，研究者对这种“跳跃-冲刷”循环沉积机制的归属存在分歧。请结合相关实验研究，说明这种沉积序列在形态动力学上究竟更接近“循环阶地”还是“跌水-深潭”体系？并指出支持“跌水-深潭”解释的关键实验证据是什么。",
+   "key_points": [
+    "Ono et al. (2021) 的实验表明，在恒定流条件下，循环阶地的水力跳跃动力学会产生复杂的变异性层序，这些层序兼具上流态和下流态床形的特征。",
+    "Slootman et al. (2021) 提出，反沙丘形成、同相波破碎、跳跃驻留在床形槽内以及最终冲刷的时间序列模式，与跌水-深潭（chute-and-pool）的形态动力学更为相似，而非循环阶地。",
+    "支持跌水-深潭解释的关键证据来自 Spinewine et al. (2009) 关于盐水密度下泄流的实验，该实验展示了在特定条件下构建浊积岩楔的过程，揭示了跳跃与深潭交替的沉积特征。"
+   ],
+   "why_hard": "需要区分两种竞争性解释（循环阶地 vs 跌水-深潭）的细微差别，并准确提取不同文献中关于时间序列模式和实验证据的具体描述，不能仅凭常识混淆两者。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "776731eacf8e37fe"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0021",
+    "776731eacf8e37fe-c0007"
+   ],
+   "seed_topic": "",
+   "seed_stub": "Experiments reveal complex, variable successions produced by cyclic step hydraulic jump dynamics under overall constant flow conditions, which share characteris || The timewise pattern of antidune for"
+  },
+  {
+   "id": "S2-08",
+   "type": "S2",
+   "question": "在解释某些具有复杂充填历史的沉积单元成因时，学界存在关于其是否为侧向迁移的分流河道或受潮汐影响的谷地充填体的不同观点。请结合相关研究，说明这两种竞争性解释各自依据的沉积相特征（如砂岩类型、层理结构等）及其对应的成因机制。",
+   "key_points": [
+    "一种观点认为这些单元是 poorly channelized flows 的记录，与侧向迁移的分流河道网络有关，其证据包括由多层河道充填体合并形成的复杂砂岩席状结构。",
+    "另一种观点认为这些单元是谷地充填沉积而非分流河道，其依据是沉积物表现出潮汐解释特征和横向连续性，下层主要为具有侧向加积特征的潮汐河道砂岩，上层则以波状/透镜状砂岩与粉砂岩互层为主。"
+   ],
+   "why_hard": "需要区分两种竞争性解释（分流河道 vs 谷地充填）各自的相特征证据，且需跨文献综合不同研究对同一现象的不同成因机制论述。",
+   "gold_docs": [
+    "4a6b1dc2e541757d",
+    "966b8a0990ac547d"
+   ],
+   "gold_claims": [
+    "4a6b1dc2e541757d-c0014",
+    "966b8a0990ac547d-c0041"
+   ],
+   "seed_topic": "",
+   "seed_stub": "These units are interpreted as the record of poorly channelized flows, associated with a network of laterally mobile distributive channels. || These two units reflect a complex fill history, and the t"
+  },
+  {
+   "id": "S3-01",
+   "type": "S3",
+   "question": "在解释粗粒浊流沉积物时，研究者常依据哪些具体的沉积构造特征来推断其为高密度浊流成因？请结合不同研究案例，说明这些构造特征（如内部结构、分选性、层理类型等）如何共同指向高密度浊流，并指出哪些特征组合具有更强的独立证据支撑。",
+   "key_points": [
+    "底部牵引构造和内部冲刷面是识别高密度浊流的关键证据",
+    "下部呈层状、中部呈块状或碟状结构的内部构造组合支持高密度浊流成因",
+    "差的分选性和内部缺乏结构特征表明快速沉降沉积机制",
+    "正常粒序与缺乏原始沉积构造的组合指向高密度浊流搬运机制",
+    "不同研究案例中，构造特征的组合（如分选性、层理类型、内部结构）共同支持高密度浊流解释"
+   ],
+   "why_hard": "需要综合多篇文献中关于高密度浊流沉积构造的不同描述，区分哪些是独立证据、哪些是推断，并理解不同构造特征组合的指示意义。",
+   "gold_docs": [
+    "0b73187ae3195eeb",
+    "a3106b06b11ea9c7"
+   ],
+   "gold_claims": [
+    "0b73187ae3195eeb-c0017",
+    "a3106b06b11ea9c7-c0008",
+    "0b73187ae3195eeb-c0010",
+    "a3106b06b11ea9c7-c0016"
+   ],
+   "seed_topic": "high-density turbidity currents",
+   "seed_stub": "The bottom traction structures and internal scours, stratified lower part, and massive or dish structures of t | Based on the poor sorting, and the internal largely structureless framework, these beds"
+  },
+  {
+   "id": "S3-02",
+   "type": "S3",
+   "question": "在分析沉积系统时，如何区分由构造沉降主导的容纳空间变化与由气候波动引起的物源供给变化？请结合Heldreich等（2017）关于滨岸储层几何形态的研究，以及Birgenheier等（2019）对始新世Green River组的研究，说明在何种沉积特征下可以判断容纳空间是主要控制因素，而在何种情况下物源供给的波动可能起主导作用。",
+   "key_points": [
+    "Heldreich等（2017）指出，滨岸储层中N:G（泥岩与砂岩）交替可能受容纳空间或物源供给（A/S比）控制，但无法单独区分两者。",
+    "Birgenheier等（2019）在Green River组Phase 3地层中观察到R区（retrogradational）叠置模式，表明容纳空间等于或超过物源供给，暗示构造沉降是主要驱动因素。",
+    "Heldreich等（2017）认为，滨岸系统中相对海平面变化（容纳空间）并非唯一控制因素，气候/环境变化导致的河流流量波动（物源供给）对储层架构有显著影响。",
+    "Birgenheier等（2019）指出，Phase 4和5的欠填充条件表明容纳空间再次增加，可能由持续或增强的构造沉降驱动。"
+   ],
+   "why_hard": "需要跨两篇文献综合判断：Heldreich等强调A/S比难以区分，而Birgenheier等通过叠置模式明确指向构造沉降，答题者需识别不同研究中对容纳空间与物源供给相对重要性的不同结论及其证据基础。",
+   "gold_docs": [
+    "1ba490e116b8e001",
+    "c4188c5facb7b174"
+   ],
+   "gold_claims": [
+    "c4188c5facb7b174-c0026",
+    "c4188c5facb7b174-c0066",
+    "1ba490e116b8e001-c0010",
+    "1ba490e116b8e001-c0026"
+   ],
+   "seed_topic": "Accommodation",
+   "seed_stub": "These high and low N:G alternations are likely to be controlled by changes in accommodation and/or sediment su | These observations suggest that accommodation (driven by changing relative sea level) w"
+  },
+  {
+   "id": "S3-03",
+   "type": "S3",
+   "question": "在超临界流控下的沉积体系中，反沙丘（antidunes）的形成与演化机制常被不同研究从不同角度探讨。请结合相关研究，说明反沙丘的沉积特征（如低角度凹/凸向上层理）与哪些其他床沙形态（如chute-and-pool或cyclic steps）在成因上存在混淆或相似性？并指出反沙丘从形成到被冲刷恢复超临界流这一完整时序过程，在动力学机制上更接近哪种床沙形态的演化模式？",
+   "key_points": [
+    "反沙丘产生的低角度凹/凸向上层理（F1.1-F1.4）与chute-and-pool或cyclic steps产生的陡倾冲刷-充填结构在沉积构造上易混淆，需通过实验对比加以区分。",
+    "反沙丘的时序演化模式（形成→同相波破碎→床沙槽内形成水跃→水跃被冲刷）在动力学机制上与chute-and-pool的床沙形态动力学更为相似，而非cyclic steps。",
+    "水跃被冲刷后，床面上方恢复超临界流条件，进而导致反沙丘的重新形成，这一过程体现了超临界流对床沙形态的持续控制。",
+    "在扇体近端（supra fan）高能环境中，反沙丘与牵引地毯床沙形态及生物扰动泥质层共同构成叶状单元的特征组合，区别于远端扇的沉积特征。"
+   ],
+   "why_hard": "需要跨多篇文献综合反沙丘的沉积构造特征、与chute-and-pool/cyclic steps的成因辨析，以及超临界流时序演化机制，单篇文献无法完整覆盖所有证据链。",
+   "gold_docs": [
+    "299d985a96eee774",
+    "4949efb978812ba0",
+    "776731eacf8e37fe"
+   ],
+   "gold_claims": [
+    "299d985a96eee774-c0003",
+    "776731eacf8e37fe-c0017",
+    "4949efb978812ba0-c0006",
+    "776731eacf8e37fe-c0007"
+   ],
+   "seed_topic": "antidunes",
+   "seed_stub": "The supra fan is much more channelized and scoured and of higher flow energy than the distal-fan. | The jump was eventually flushed, restoring supercritical conditions everywhere above the bed and lea"
+  },
+  {
+   "id": "S3-04",
+   "type": "S3",
+   "question": "在研究床面形态（bedforms）的演化与沉积记录时，我们如何区分哪些关于其迁移和改造的结论是有多类独立证据支撑的，而哪些只是基于形态相似性的推断？请结合具体的研究案例说明。",
+   "key_points": [
+    "Englert et al. (2021) 通过重复测量（repeat surveys）直接观测到床面形态的脊线在每日调查间发生了向上坡方向的迁移，迁移距离从几米到几十米不等，且爬升角或下降角变化明显（平均0.2°到29°的爬升，个别形态在14°下降至90°爬升之间变化）。",
+    "同一研究中，通过量化分析发现，床面形态背侧（leeside）的侵蚀导致先前沉积层被改造，在调查时间间隔内，与特定时间步相关的沉积物最多有75%（平均39%）被移除，这为沉积物保存率提供了定量证据。",
+    "由于该时期南部水道未发生三角洲唇缘失稳（delta lip failures），与床面形态相互作用的水流事件被解释为浊流（turbidity currents），这一解释依赖于对特定地质事件缺失的排除法推理。",
+    "Chakraborty et al. (2010) 在科西巨扇（Kosi megafan）的研究中，基于砂体厚度、床面形态尺度以及该相与FA-I沉积物的横向叠置关系，推断是局部水道改造而非存在不同级别的大水道，这一结论主要基于形态相似性和沉积相横向对比，缺乏直接的水动力过程观测证据。"
+   ],
+   "why_hard": "需要区分直接观测证据（如重复测量、定量侵蚀分析）与基于形态相似性的推断（如科西巨扇的水道改造解释），并理解不同证据类型对结论支撑强度的差异。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "60e76cede630d8e6"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0005",
+    "60e76cede630d8e6-c0016",
+    "2cc0079c07c89784-c0003",
+    "2cc0079c07c89784-c0004"
+   ],
+   "seed_topic": "bedforms",
+   "seed_stub": "Erosion on the leeside of bedforms led to reworking of previous stratigraphy where up to 75% of deposits (aver | In view of the similarity of sandbody thickness, scale of bedforms and lateral juxtapos"
+  },
+  {
+   "id": "S3-05",
+   "type": "S3",
+   "question": "在研究湖海进积（Transgression）现象时，不同地质环境下的证据链存在显著差异。请结合Green River Formation、Neslen Formation及Balta Formation的案例，分析哪些地层单元提供了直接的古生物或沉积相变证据来确认进积过程，而哪些解释主要依赖于地震反射界面的几何形态假设？",
+   "key_points": [
+    "Green River Formation的Phase 3通过记录湖平面上升导致的滨岸及亚滨岸相变，提供了进积的直接沉积学证据",
+    "Neslen Formation通过从MPZ到BBSB再到TCSB的海相过程增强及TCSB底部的MFS解释，确认了进积事件",
+    "Balta Formation通过FA4之上泥岩中的微体古生物化石及尖锐接触面，证实了向离岸环境的快速转变",
+    "地震层序地层学对进积的解释主要基于反射界面为等时面及全球海平面变化的假设，属于间接推断而非直接沉积证据"
+   ],
+   "why_hard": "需要区分直接沉积/古生物证据与基于地震几何形态的理论推断，并跨三个不同地质案例进行综合对比。",
+   "gold_docs": [
+    "1ba490e116b8e001",
+    "1ee6e3549acdce4e",
+    "98e21de191092f85",
+    "f00fd61e502229ed"
+   ],
+   "gold_claims": [
+    "1ba490e116b8e001-c0011",
+    "1ee6e3549acdce4e-c0004",
+    "98e21de191092f85-c0027",
+    "f00fd61e502229ed-c0021"
+   ],
+   "seed_topic": "Transgression",
+   "seed_stub": "Phase 3 in the upper middle Green River Formation is characterized by waning hyperthermal regime conditions in | The successive increase in marine processes preserved upwards from the MPZ to the BBSB "
+  },
+  {
+   "id": "S3-06",
+   "type": "S3",
+   "question": "在评估砂岩地层的成因与分布时，哪些结论拥有地震属性、岩芯及测井等多源数据的独立交叉验证，而哪些主要依赖沉积学相模式或生物扰动等间接证据进行推断？",
+   "key_points": [
+    "砂岩与泥岩的岩性区分及河道边缘成像，拥有地震RMS能量属性与岩芯、测井数据校准的独立多源证据支撑。",
+    "砂岩厚度与下伏砂岩发育程度的负相关关系，主要基于特定煤系地层的地质观察，缺乏跨区域的独立多源数据验证。",
+    "远端泛滥平原砂岩的成因解释，主要依赖沉积学相模式（如悬浮沉降、低能洪水）及生物扰动等间接证据，属于推断性结论。",
+    "海陆过渡带砂岩相的成因解释，主要依赖沉积学相模式（如大陆坡沉积），缺乏独立的多源数据交叉验证。"
+   ],
+   "why_hard": "需要区分哪些结论有地震、岩芯、测井等多源数据的独立交叉验证，哪些仅依赖沉积学相模式或生物扰动等间接证据进行推断，考察对证据类型的辨析能力。",
+   "gold_docs": [
+    "1ee6e3549acdce4e",
+    "c4188c5facb7b174",
+    "d38b58b8c8c17b67",
+    "ff9c50b0967d127a"
+   ],
+   "gold_claims": [
+    "1ee6e3549acdce4e-c0015",
+    "d38b58b8c8c17b67-c0021",
+    "c4188c5facb7b174-c0001",
+    "ff9c50b0967d127a-c0023"
+   ],
+   "seed_topic": "sandstones",
+   "seed_stub": "The thickness of coal seams is greatest where there is no underlying sandstone and thinnest where sandstone-do | The alternating, thick, massive, brownish-red mudstones and very thin layers of brownis"
+  },
+  {
+   "id": "S3-07",
+   "type": "S3",
+   "question": "在分析晚中新世巴尔塔组（Balta Formation）及类似临时性河流终端叶沉积时，地质学家通常依据哪些具体的相带垂向叠置关系或沉积物特征变化来推断体系的前积（progradation）？请结合具体地层单元说明这些推断的证据基础。",
+   "key_points": [
+    "巴尔塔组下部未分化单元（N1bl1-2）表现为不规则砂泥结构，向上过渡到以河流相为主的砂质单元（N1bl3），这种垂向相带变化被解释为大型河流-三角洲体系的前积。",
+    "在原先由前三角洲-远海泥岩主导的区域，三角洲前缘砂岩（N1bl1单元）的出现和堆积，标志着发生了显著的前积阶段。",
+    "在临时性河流终端叶序列中，从第一个砂质叶到第二个砂质叶，厚度、粒度及推断的流动能量增加，反映了相带从下部到中部的总体前积。",
+    "砂质叶沉积物顶部出现河道沉积物，被视为体系前积的直接证据。"
+   ],
+   "why_hard": "需要综合不同研究区（巴尔塔组与临时性河流终端叶）和不同证据类型（相带垂向分布、粒度/能量变化、特定沉积物叠置关系）来全面回答前积的判据，单一文献无法覆盖所有证据类型。",
+   "gold_docs": [
+    "4a6b1dc2e541757d",
+    "98e21de191092f85"
+   ],
+   "gold_claims": [
+    "98e21de191092f85-c0029",
+    "98e21de191092f85-c0038",
+    "4a6b1dc2e541757d-c0008",
+    "4a6b1dc2e541757d-c0015"
+   ],
+   "seed_topic": "Progradation",
+   "seed_stub": "In conclusion, we interpret the vertical distribution of facies associations to reflect large scale progradati | The arrival of the delta-front deposits of the N1bl1 unit in an extensive area previous"
+  },
+  {
+   "id": "S3-08",
+   "type": "S3",
+   "question": "在 Contessa K 层序的 CKB 浊积岩体中，Facies B2 所代表的沉积单元在流体动力学上处于什么阶段？请结合其内部层理特征与古水流方向，说明该相的成因机制，并指出哪些结论有直接证据支撑，哪些属于推断。",
+   "key_points": [
+    "Facies B2 属于 CKB 浊积岩体上部稀释性湍流阶段，伴随向东南方向发展的回流",
+    "Facies B2 的层理由双凸不对称巨波痕和丘状构造组成，古水流方向指向东南",
+    "Facies B2 的层理集通常被反弹层分隔，这些反弹层记录了密度界面",
+    "反弹层形成机制的解释（回流经历多次侧向反射导致侧向波延迟）属于推断性解释"
+   ],
+   "why_hard": "需要区分哪些是直接的沉积构造证据（如波痕形态、古水流方向），哪些是对流体动力学过程的推断性解释，且需跨多条主张综合判断。",
+   "gold_docs": [
+    "001c21cfb2c1454a"
+   ],
+   "gold_claims": [
+    "001c21cfb2c1454a-c0009",
+    "001c21cfb2c1454a-c0017",
+    "001c21cfb2c1454a-c0016"
+   ],
+   "seed_topic": "Facies B2",
+   "seed_stub": "The turbidity current that deposited the CKB can be subdivided into three parts: a basal high-density primary  | A possible explanation is that the reversing flow can undergo various minor lateral ref"
+  },
+  {
+   "id": "S4-01",
+   "type": "S4",
+   "question": "在研究冲积扇或三角洲的河道-叶瓣过渡带时，沉积学家常依据狭窄的冲刷构造（scours）及其内部充填物（如含泥砾的砂岩）来推断水跃（hydraulic jump）的发生。然而，这种“冲刷构造即水跃证据”的判识并非绝对。请结合不同沉积环境（如超临界流控制的扇上体、临时性洪流等）的实例，说明在哪些特定的动力学或几何条件下，类似的冲刷构造可能由其他机制（如局部流态调整、底质液化或周期性台阶发育）形成，从而使得单纯依据冲刷形态推断水跃的结论失效或需要修正？",
+   "key_points": [
+    "在扇上体（supra-fan）顶部，当超临界流因达到最大高程而发生阻塞（choke）时，水跃会向上扩张，此时冲刷构造的终止与'pappy'砾质砂岩及底质液化相关，而非典型的水跃直接沉积。",
+    "在临时性洪流（ephemeral fluvial）环境中，局部冲刷可能仅促进流态的局部扩张和临时性水跃，导致局部沉积，而非持续的水跃过程。",
+    "在持续高弗劳德数（Froude number）流条件下，水跃可能以周期性台阶（cyclic-step）的形式在规则分布的长条状冲刷中稳定下来，其形态和间距（如60-120米）与瞬时水跃不同。",
+    "狭窄冲刷中含有的极局部来源的泥砾（mud clasts）是支持水跃过程的关键证据，但若缺乏此类特定沉积物特征，仅凭冲刷形态可能误判为其他流态调整机制。"
+   ],
+   "why_hard": "需要综合多篇文献中关于水跃在不同流态（超临界、临时性、周期性）和不同沉积位置（扇顶、冲刷内）的细微差别，区分水跃的直接证据与类似形态的其他成因机制。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "299d985a96eee774",
+    "9a2241a56ba4d825"
+   ],
+   "gold_claims": [
+    "1e436f6055d262b6-c0012",
+    "299d985a96eee774-c0004",
+    "9a2241a56ba4d825-c0027",
+    "9a2241a56ba4d825-c0028"
+   ],
+   "seed_topic": "hydraulic jump",
+   "seed_stub": "Narrow scours including mud clasts of very local origin suggest hydraulic jump processes in agreement with dep | The facies-bounded termination of the supra-fan is here related to its maximum elevatio"
+  },
+  {
+   "id": "S4-02",
+   "type": "S4",
+   "question": "在解释深水或扇三角洲沉积序列中出现的陡倾冲刷-充填构造时，地质学家通常会在“循环台阶”与“沟槽-池”两种成因模型间进行判别。请结合现代海底观测与古沉积记录，说明循环台阶模型成立所依赖的关键流体动力学条件（如基底状态与堆积速率），并指出在何种沉积构造特征下，该模型比沟槽-池模型更具解释力？",
+   "key_points": [
+    "循环台阶的形成需要浊流具有致密的基底层（dense basal layers）",
+    "该模型通常适用于低堆积速率（low-aggradation）的环境条件",
+    "当陡倾的冲刷-充填构造在横向上发生合并（amalgamated），而非过渡为其他相带时，循环台阶是更可能的解释",
+    "此类构造通常表现为数十米长宽、厚度小于1米的低角度背斜/向斜层理"
+   ],
+   "why_hard": "需要综合现代海底观测（Englert）确定的流体动力学前提（致密基底、低堆积）与古沉积相判别标准（Wang）中的构造合并特征，才能完整界定该模型的适用边界。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "4949efb978812ba0"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0001",
+    "2cc0079c07c89784-c0002",
+    "4949efb978812ba0-c0006",
+    "4949efb978812ba0-c0007"
+   ],
+   "seed_topic": "cyclic step",
+   "seed_stub": "Similar deposit dimensions, facies and architecture are observed in all datasets, which span different turbidi | These results support process-based relationships for these deposits, associated with s"
+  },
+  {
+   "id": "S4-03",
+   "type": "S4",
+   "question": "在解释海底浊流沉积序列中出现的细粒硅质岩层或含泥砂岩时，通常将其归因于风暴再改造或流体与周围介质混合稀释。然而，在特定构造背景下，这种解释可能并不成立。请结合相关研究，说明在什么具体条件下，这些看似由风暴或混合过程形成的沉积特征，实际上可能是由内部波与单向浊流相互作用产生的干涉现象所致？",
+   "key_points": [
+    "细粒硅质岩层或含泥砂岩通常被解释为风暴再改造或浊流与周围介质混合稀释的结果",
+    "在盆地边缘存在侧向反射构造（如Verghereto或Lamone构造）时，内部波会产生侧向反射",
+    "反射的内部波与向北流动的单向浊流发生建设性或破坏性干涉",
+    "这种干涉作用可以诱导沉积物粒度或结构的变化，形成类似风暴或混合过程的假象"
+   ],
+   "why_hard": "需要识别出常规解释（风暴/混合）的局限性，并跨文献整合出'内部波干涉'这一替代机制及其特定的构造前提条件。",
+   "gold_docs": [
+    "001c21cfb2c1454a",
+    "099a62c7ab3a83b1",
+    "0a767b18365d0ad6"
+   ],
+   "gold_claims": [
+    "099a62c7ab3a83b1-c0005",
+    "0a767b18365d0ad6-c0020",
+    "001c21cfb2c1454a-c0005",
+    "001c21cfb2c1454a-c0007"
+   ],
+   "seed_topic": "turbidity current",
+   "seed_stub": "The relatively finer-grained siltrich beds present in the lower part of the Delgado sequences are interpreted  | The muddy sandstones in the upper part of Type B beds suggests that there was some mixi"
+  },
+  {
+   "id": "S4-04",
+   "type": "S4",
+   "question": "在解释前陆盆地或湖盆沉积序列的进积（progradation）趋势时，通常认为这是沉积物供给过剩的结果。然而，结合巴尔塔组（Balta Formation）与绿河组（Green River Formation）的沉积记录，这种“进积必然源于沉积物供给增加”的推论存在哪些具体的限定条件或反例？在什么特定的水动力或气候背景下，即使沉积物供给量没有显著增加甚至较低，也会出现向上砂岩比例增加或看似进积的层序特征？",
+   "key_points": [
+    "进积趋势可能源于可容纳空间（accommodation space）的逐渐减小，而非沉积物供给量的增加（如巴尔塔组N1bl2至N1bl3单元，砂岩比例增加但供给量未显著变化）。",
+    "在干旱气候条件下，高蒸发率与低沉积物供给共同作用，可能导致湖泊系统出现特定的沉积响应，这与湿润环境下的高供给进积机制不同。",
+    "层序的叠置方式（如加积或退积）直接反映了可容纳空间与沉积物供给的相对关系，若可容纳空间等于或超过供给，则表现为加积或退积，而非进积。",
+    "仅凭砂岩比例向上增加不能直接推断沉积物供给增加，需结合相类型相似性及可容纳空间变化综合判断。"
+   ],
+   "why_hard": "需要综合两篇不同文献中关于“可容纳空间与沉积供给平衡”的对比分析，区分出“供给过剩”与“空间缩减”两种导致进积或砂岩比例增加的不同机制，并识别出干旱气候下的特殊例外情况。",
+   "gold_docs": [
+    "1ba490e116b8e001",
+    "98e21de191092f85"
+   ],
+   "gold_claims": [
+    "98e21de191092f85-c0031",
+    "98e21de191092f85-c0034",
+    "1ba490e116b8e001-c0010",
+    "1ba490e116b8e001-c0028"
+   ],
+   "seed_topic": "sediment supply",
+   "seed_stub": "The most likely cause of the large-scale progradation is, in this case, excess sediment supply in comparison w | The general upward increase in sand proportion, in combination with the similarity in f"
+  },
+  {
+   "id": "S4-05",
+   "type": "S4",
+   "question": "在解释沉积体终止或相变时，常将其归因于超临界流在出口处的阻塞与向上扩展。请结合不同地质背景的案例，说明这种“超临界流导致相界终止”的解释模型存在哪些具体的适用局限或例外情况？在哪些特定的沉积动力学条件下，类似的层序特征可能由其他机制（如非超临界过程）主导？",
+   "key_points": [
+    "超临界流导致的相界终止通常伴随特定的沉积特征，如‘糊状’砾质砂岩（pappy pebbly sandstone）和基底液化，且与沉积体达到最大高程有关。",
+    "并非所有具有类似层序特征的沉积体都形成于超临界流环境，例如纳奈莫组（Nanaimo Group）的层序虽显示超临界流条件，但整体处于低加积（low aggradation）且波动的体制中，这与某些高加积环境不同。",
+    "大型波状构造（如DU6下部岩相组合中5-10米波长的起伏）虽强烈暗示超临界流，但也可能与其他高流速过程混淆，需结合具体构造背景判断。",
+    "层序中低流态（LFR）和高流态（UFR）结构的交替出现，表明沉积过程可能在超临界快速沉积与亚临界沙丘迁移之间切换，而非单一的超临界流控制，这构成了对单一超临界解释的替代或补充机制。"
+   ],
+   "why_hard": "需要综合多篇文献，区分超临界流的典型标志（如液化、糊状结构）与其他高流速或混合流态（如LFR/UFR交替、低加积环境）的细微差别，并识别出哪些情况下超临界解释并非唯一或主导机制。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "299d985a96eee774",
+    "2cc0079c07c89784",
+    "8081101a886612dd"
+   ],
+   "gold_claims": [
+    "299d985a96eee774-c0004",
+    "2cc0079c07c89784-c0031",
+    "1e436f6055d262b6-c0024",
+    "8081101a886612dd-c0008"
+   ],
+   "seed_topic": "supercritical flow",
+   "seed_stub": "The facies-bounded termination of the supra-fan is here related to its maximum elevation, causing the lobe-fee | The presence and architecture of Nanaimo Group deposits exposed around the Twin Beaches"
+  },
+  {
+   "id": "S4-06",
+   "type": "S4",
+   "question": "在缺乏海岸线显著凹陷（如海湾）的海峡环境中，潮汐流对两岸沉积体系（如三角洲或岸滩）的侵蚀作用是否必然表现为沿海峡轴线最强？请结合流体动力学机制与沉积相证据，说明该结论的适用条件及可能存在的例外情况。",
+   "key_points": [
+    "在缺乏海岸线凹陷时，潮汐流在海峡轴线处流速最快，向两岸边缘因浅水底摩擦效应而减速，导致轴线处侵蚀/分选作用最强。",
+    "该结论的前提是海岸线平直或无显著凹陷；若存在海岸线凹陷，潮汐流可能因局部地形改变流向或增强，导致边缘侵蚀增强，从而推翻轴线最强的结论。",
+    "沉积证据显示，向边缘方向沉积物厚度减小、交错层理厚度变薄（如从2-3米降至0.4米），反映了从轴线到边缘能量递减的趋势，支持轴线流速更快的观点。",
+    "潮汐流的周期性涨落（流速波动）可通过交错层理单元、再活化面及泥质夹层等沉积特征识别，这些特征在边缘和轴线均可能出现，但能量强度不同。"
+   ],
+   "why_hard": "需要综合流体动力学原理（轴线快、边缘慢）与具体沉积相证据（厚度变化、交错层理特征），并识别出‘海岸线凹陷’这一关键限定条件，才能完整回答例外情况。",
+   "gold_docs": [
+    "6eec107c11a70829",
+    "966b8a0990ac547d",
+    "ad51601db2201fc2"
+   ],
+   "gold_claims": [
+    "6eec107c11a70829-c0003",
+    "6eec107c11a70829-c0011",
+    "966b8a0990ac547d-c0019",
+    "ad51601db2201fc2-c0018"
+   ],
+   "seed_topic": "tidal current",
+   "seed_stub": "Tidal ravinements in straits may derive from a process of lateral expansion of the tidal currents flowing para | In the absence of relevant coastal indentations, tidal currents are indeed faster along"
+  },
+  {
+   "id": "S4-07",
+   "type": "S4",
+   "question": "在讨论斜坡沟谷（slope gullies）的成因时，有观点认为其充填物主要源于超密度流（hyperpycnal flows）。请结合相关研究，说明这种解释通常适用于哪种特定的沉积环境或地貌背景？同时，指出在哪些情况下，斜坡沟谷的成因可能并非超密度流，而是由其他机制（如重力坍塌）主导？",
+   "key_points": [
+    "超密度流成因通常与陡峭的地形梯度、断层控制的边缘构造背景有关，且常伴随高沉积物通量的河流事件。",
+    "在斯匹次卑尔根中央盆地始新世斜积体中，斜坡沟谷被细粒或中粒浊积岩充填，其成因被解释为来自远端分流河道和口坝系统的超密度流，而非局部坍塌。",
+    "在某些情况下，斜坡沟谷的成因可能是软沉积物变形或局部坍塌，特别是当缺乏明显的河流直接供砂证据或地形条件不支持超临界流时。",
+    "超密度流的识别常依赖于特定的沉积构造，如逆粒序和正粒序的互层堤坝沉积，或爬升波痕等指示高沉积物供给率的特征。"
+   ],
+   "why_hard": "需要区分不同地质背景下斜坡沟谷的成因机制，并识别出超密度流解释的适用条件（如地形、构造背景）及其局限性（如与其他重力过程的竞争），这要求综合多篇文献中关于沉积构造、地貌背景和成因解释的细微差别。",
+   "gold_docs": [
+    "0a767b18365d0ad6",
+    "1ba490e116b8e001",
+    "1e436f6055d262b6",
+    "6eec107c11a70829"
+   ],
+   "gold_claims": [
+    "0a767b18365d0ad6-c0042",
+    "6eec107c11a70829-c0032",
+    "1ba490e116b8e001-c0020",
+    "1e436f6055d262b6-c0003"
+   ],
+   "seed_topic": "hyperpycnal flow",
+   "seed_stub": "Slope gullies (i.e. chutes of up to 3 m thick and 50 to 100 m wide) were also documented in the Eocene clinoth | The steep bathymetric gradient was related to the morpho-tectonic setting of this fault"
+  },
+  {
+   "id": "S4-08",
+   "type": "S4",
+   "question": "在分析河流沉积体系时，若观察到河道内部存在干裂构造且伴随特定的生物扰动特征，这通常暗示了怎样的水文与气候背景？同时，如果该体系被认定为受潮汐影响的河流系统，其沉积相组合在能量状态和流向特征上应具备哪些关键标志，以区别于典型的单向流河道？",
+   "key_points": [
+    "干裂构造指示河道曾间歇性干涸，常见于干旱至半干旱气候环境。",
+    "短小的遗迹化石长度暗示地下水位相对较高，可能反映特定的水文条件。",
+    "潮汐影响下的河流系统通常表现为稳定的能量条件和单向水流方向。",
+    "此类系统中缺乏水流反向（current reversal）的证据，是区分其与双向潮汐流的关键特征。"
+   ],
+   "why_hard": "需要综合不同文献中关于干裂构造的气候指示意义、遗迹化石的水文含义，以及潮汐河流特有的稳定单向流沉积特征，才能完整回答该问题。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "ad51601db2201fc2",
+    "b8bf18a57cbb7944",
+    "c2c4cf7cb31fd143"
+   ],
+   "gold_claims": [
+    "1e436f6055d262b6-c0010",
+    "c2c4cf7cb31fd143-c0015",
+    "ad51601db2201fc2-c0005",
+    "b8bf18a57cbb7944-c0015"
+   ],
+   "seed_topic": "channel",
+   "seed_stub": "The number and the limited size of the channels suggest a network of relatively small channels rather than a t | The occurrence of desiccation cracks in correspondence with set boundaries indicates th"
+  },
+  {
+   "id": "S5-01",
+   "type": "S5",
+   "question": "在深水与浅水沉积体系中，如何依据沉积物的几何形态、内部结构及形成机制，区分由浊流形成的“Cyclic Steps”（循环台阶）与河流-湖泊体系中的“Delta Front”（三角洲前缘）或“Mouthbar”（河口坝）？",
+   "key_points": [
+    "Cyclic Steps 通常表现为数十米长宽、厚度小于1米的低角度、向下游后退的层序，由具有致密底层的高密度浊流在低淤积速率条件下形成。",
+    "Delta Front 或 Mouthbar 在浅水湖泊环境中常因容纳空间受限而发育为长距离延伸的河口坝复合体，其几何形态呈板状、叶状或向上凸出。",
+    "Delta Front 的沉积物内部常可见反粒序的粉砂岩和泥岩层，以及具有切向交错层理的波纹构造，这与 Cyclic Steps 的均质或特定浊积岩结构不同。"
+   ],
+   "why_hard": "需要综合深水浊积岩的三维几何特征与浅水河流-湖泊体系的沉积构造及成因机制，跨环境对比才能准确区分。",
+   "gold_docs": [
+    "0a767b18365d0ad6",
+    "1ba490e116b8e001",
+    "2cc0079c07c89784"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0001",
+    "2cc0079c07c89784-c0002",
+    "0a767b18365d0ad6-c0031",
+    "1ba490e116b8e001-c0021"
+   ],
+   "seed_topic": "Cyclic Steps vs Delta Front",
+   "seed_stub": "Cyclic Steps || Delta Front"
+  },
+  {
+   "id": "S5-02",
+   "type": "S5",
+   "question": "在分析沉积相时，如何依据具体的沉积构造特征区分由反沙丘（antidunes）形成的层理与典型的三角洲平原（Delta Plain）沉积单元？请结合层理形态、成因机制及平面展布特征进行说明。",
+   "key_points": [
+    "反沙丘通常形成低角度、向上凹或凸的层理（low-angle concave- and convex-up laminations），其成因与超临界流有关。",
+    "三角洲平原单元（如DU6）在剖面上表现为从陡倾斜层理（clinothems）向近水平层理（subhorizontal stratal patterns）的过渡，反映了地形坡度突变（delta brink）。",
+    "三角洲平原环境在平面上常表现为遗留的辫状河道（relict braided channels），且古水流方向可能呈现多向性（如向西和向东）。",
+    "反沙丘层理与三角洲平原沉积单元在成因上不同：前者由高能超临界流形成，后者由河流主导的沉积过程形成，且两者在层理倾角和平面形态上有显著差异。"
+   ],
+   "why_hard": "需要综合不同文献中关于反沙丘层理形态、三角洲平原剖面特征及平面展布的描述，区分两种不同成因的沉积构造，避免混淆。",
+   "gold_docs": [
+    "1e436f6055d262b6",
+    "299d985a96eee774",
+    "4949efb978812ba0"
+   ],
+   "gold_claims": [
+    "299d985a96eee774-c0003",
+    "4949efb978812ba0-c0006",
+    "1e436f6055d262b6-c0023",
+    "1e436f6055d262b6-c0025"
+   ],
+   "seed_topic": "antidunes vs Delta Plain",
+   "seed_stub": "antidunes || Delta Plain"
+  },
+  {
+   "id": "S5-03",
+   "type": "S5",
+   "question": "在古近纪盆地沉积体系中，如何从沉积记录上区分由变流量河流（variable-discharge rivers）形成的宏观床面形态与由浊流（turbidity currents）塑造的床面形态？请结合具体的沉积特征和迁移方向说明。",
+   "key_points": [
+    "变流量河流的宏观床面形态（macroforms）常被认为发育不良或不存在，但实际存在低角度下游倾斜堆积、陡峭上游堆积和垂直加积等样式",
+    "变流量河流的沉积特征包括丰富的弗劳德数超临界流（Froude supercritical flow）和高沉积速率的沉积物",
+    "浊流与床面形态相互作用时，床面形态的波峰会向上游方向迁移（upslope migration），且迁移距离可达数米至数十米",
+    "浊流作用下床面形态的爬升角或下降角较小（平均0.2°至29°），且没有三角洲唇部崩塌（delta lip failures）发生"
+   ],
+   "why_hard": "需要综合两篇不同文献中关于变流量河流宏观床面形态的沉积特征与浊流作用下床面形态迁移方向及角度的描述，才能完整区分两者的判据。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "4949efb978812ba0"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0003",
+    "2cc0079c07c89784-c0004",
+    "4949efb978812ba0-c0009",
+    "4949efb978812ba0-c0010"
+   ],
+   "seed_topic": "bedforms vs Variable-Discharge Rivers",
+   "seed_stub": "bedforms || Variable-Discharge Rivers"
+  },
+  {
+   "id": "S5-04",
+   "type": "S5",
+   "question": "在分析沉积相时，如何从形态特征上区分波浪作用形成的对称波纹与河流或潮汐通道中的沉积结构？请结合具体特征说明。",
+   "key_points": [
+    "波浪波纹具有对称形态，通常由风暴消退期或平静天气的波浪再作用形成。",
+    "河流或潮汐通道沉积表现为透镜状沉积体，伴随交错层理、波纹层理及砂泥比的变化。",
+    "河流通道沉积结构混合反映了气候季节性变化，如从强季节性向弱季节性转变。"
+   ],
+   "why_hard": "需要综合波浪波纹的形态特征与河流/潮汐通道的沉积结构差异，并理解其背后的环境意义。",
+   "gold_docs": [
+    "001c21cfb2c1454a",
+    "0a767b18365d0ad6",
+    "1ba490e116b8e001",
+    "966b8a0990ac547d"
+   ],
+   "gold_claims": [
+    "001c21cfb2c1454a-c0004",
+    "0a767b18365d0ad6-c0028",
+    "1ba490e116b8e001-c0013",
+    "966b8a0990ac547d-c0004"
+   ],
+   "seed_topic": "Wave Ripples vs fluvial channels",
+   "seed_stub": "Wave Ripples || fluvial channels"
+  },
+  {
+   "id": "S5-05",
+   "type": "S5",
+   "question": "在识别深水沉积环境中的“循环阶地”（cyclic step）沉积体时，仅依靠岩性相（如块状砂岩或互层砂泥岩）是否足以做出可靠判断？请结合沉积构造特征与三维层序表达，说明为什么单一相模式存在局限性，并指出在缺乏完整三维信息的情况下，应如何结合古水流方向与沉积体系背景（如三角洲或冰前平原）来辅助区分循环阶地沉积与常规浊流或三角洲前积体。",
+   "key_points": [
+    "循环阶地沉积通常由合并的块状、分选差的砂岩（L1）和高能互层砂泥岩（L2）组成，这些相传统上被归因于部分旁路或衰减的高密度浊流。",
+    "沉积相具有多变性和非唯一性，仅凭岩性相在单井或局部露头中不足以确证循环阶地，因为相模式可能受沿阶地变异、保存不全或预测模型复杂性的影响。",
+    "古水流指示（如通道走向、通道内倾斜沉积面及封盖层古水流方向）需与区域沉积背景（如冰前平原或三角洲发育）一致，才能辅助确认沉积构造的成因归属。",
+    "三角洲前积体与循环阶地沉积在岩性上可能相似，但三角洲沉积通常伴随向湖盆推进的口坝形成，而循环阶地则与特定浊流动力学过程相关，需结合三维层序表达和古水流数据加以区分。"
+   ],
+   "why_hard": "需综合多篇文献中关于相非唯一性、三维层序表达局限及古水流-沉积体系耦合关系的论述，才能完整回答为何单靠岩性相不可靠及如何跨尺度辅助判别。",
+   "gold_docs": [
+    "2cc0079c07c89784",
+    "45816ff3af16d12e",
+    "4949efb978812ba0"
+   ],
+   "gold_claims": [
+    "2cc0079c07c89784-c0024",
+    "2cc0079c07c89784-c0025",
+    "45816ff3af16d12e-c0010",
+    "4949efb978812ba0-c0016"
+   ],
+   "seed_topic": "Cyclic Step Deposits vs deltas",
+   "seed_stub": "Cyclic Step Deposits || deltas"
+  },
+  {
+   "id": "S5-06",
+   "type": "S5",
+   "question": "在沉积相分析中，上滩面（Upper Shoreface）与风暴浪成因的HCS（Hummocky Cross-Stratification）常被混淆。请结合具体地层实例，说明上滩面沉积的典型结构特征及其成因机制，并解释为何某些曾被误判为HCS的层理实际上应归因于高密度浊流中的超临界沙丘（antidunes），从而支持深海而非浅海的环境解释。",
+   "key_points": [
+    "上滩面沉积表现为向上变粗的细-中粒砂岩序列，伴随沉积结构指示的向上水动力增强，并包含SCS和HCS层理，反映风暴浪作用。",
+    "上滩面的平面-切向交错层理由简单和复合二维沙丘迁移形成，是典型的上滩面环境标志。",
+    "某些被误判为HCS的层理（如Tajau砂岩成员）实为高密度浊流中形成的超临界沙丘，依据是其粗粒质地、间隔层理及与其他水下密度流沉积物的共生关系。",
+    "HCS在较细粒的硅质岩层中指示风暴事件再改造，但需结合粒度、层理类型及共生沉积物区分其与浊流成因的类似结构。"
+   ],
+   "why_hard": "需综合多篇文献中关于HCS成因的多重解释（风暴浪 vs 浊流），并区分上滩面与深海环境的判据，涉及沉积结构、粒度序列及水动力机制的跨文献对比。",
+   "gold_docs": [
+    "099a62c7ab3a83b1",
+    "0b73187ae3195eeb",
+    "966b8a0990ac547d",
+    "cfaff99925271a43"
+   ],
+   "gold_claims": [
+    "966b8a0990ac547d-c0024",
+    "cfaff99925271a43-c0004",
+    "099a62c7ab3a83b1-c0005",
+    "0b73187ae3195eeb-c0004"
+   ],
+   "seed_topic": "Hummocky Cross-Stratification vs Upper Shoreface",
+   "seed_stub": "Hummocky Cross-Stratification || Upper Shoreface"
+  },
+  {
+   "id": "S5-07",
+   "type": "S5",
+   "question": "在分析浅水海岸带与快速沉积环境的地质记录时，如何依据生物扰动特征及特定沉积构造来区分软沉积物变形（Soft sediment deformation）与滨岸相（Shoreface）的成因机制？请结合相关研究说明两者的关键判别依据。",
+   "key_points": [
+    "软沉积物变形通常伴随生物扰动的缺失，表明沉积过程极为迅速，来不及形成生物扰动结构。",
+    "软沉积物变形常表现为米尺级的逃逸构造（如水流逃逸构造），是快速沉积的直接证据。",
+    "滨岸相的上倾限（即海侵范围）通常由抬升的泥炭沼泽（coal mires）的最外侧位置界定。",
+    "滨岸砂体通常位于煤层之下，且常与三角洲或海峡边缘系统相关联，区别于单纯的软沉积物变形层。"
+   ],
+   "why_hard": "需要综合不同文献中关于快速沉积构造特征（生物扰动缺失、逃逸构造）与海岸带相序关系（煤层与砂体的空间配置、海侵边界）的独立证据，才能完整区分两种地质现象的判据。",
+   "gold_docs": [
+    "099a62c7ab3a83b1",
+    "1ee6e3549acdce4e",
+    "6eec107c11a70829",
+    "776731eacf8e37fe"
+   ],
+   "gold_claims": [
+    "099a62c7ab3a83b1-c0037",
+    "776731eacf8e37fe-c0009",
+    "1ee6e3549acdce4e-c0013",
+    "6eec107c11a70829-c0003"
+   ],
+   "seed_topic": "Soft sediment deformation vs Shoreface",
+   "seed_stub": "Soft sediment deformation || Shoreface"
+  },
+  {
+   "id": "S5-08",
+   "type": "S5",
+   "question": "在分析近岸及河流沉积序列时，如何依据层理特征与沉积环境背景，区分由波浪-潮流联合动力作用形成的交错层理，与河流决口（avulsion）事件导致的沉积响应？",
+   "key_points": [
+    "近岸交错层理是波浪与潮流联合动力作用下的产物，通常出现在近岸带，且可能伴随火山、陆源及碳酸盐沉积的交互作用。",
+    "河流决口常由沿河道坡度降低和漫滩横向坡度增加共同驱动，导致河流通过决口通道改道。",
+    "决口事件后，若洪水强度衰减较慢，会在上覆沉积物中保留退水期沉积，表现为上覆交错层理。",
+    "决口与三角洲前缘的频繁交互会导致岸线高度不规则，沉积物中常出现碳酸盐颗粒灰岩与硅质砂岩的交替层。"
+   ],
+   "why_hard": "需要综合近岸动力过程、河流地貌演化机制及决口后的沉积响应特征，跨文献整合不同环境下的判据。",
+   "gold_docs": [
+    "0b73187ae3195eeb",
+    "4949efb978812ba0",
+    "4a6b1dc2e541757d",
+    "8081101a886612dd"
+   ],
+   "gold_claims": [
+    "0b73187ae3195eeb-c0029",
+    "8081101a886612dd-c0009",
+    "4949efb978812ba0-c0012",
+    "4a6b1dc2e541757d-c0018"
+   ],
+   "seed_topic": "Cross-Strata vs River Avulsion",
+   "seed_stub": "Cross-Strata || River Avulsion"
+  }
+ ]
+}

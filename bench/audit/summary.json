@@ -1,0 +1,14 @@
+{
+ "n": 100,
+ "support": {
+  "no": 21,
+  "support": 13,
+  "partial": 66
+ },
+ "error_type": {
+  "restate": 14,
+  "": 15,
+  "overreach": 67,
+  "irrelevant": 4
+ }
+}
